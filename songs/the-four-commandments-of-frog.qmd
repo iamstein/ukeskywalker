@@ -20,13 +20,13 @@ Give [F] water to your frog. <ribbit, ribbit>
 Give [C] food to your frog. <ribbit, ribbit>
 And [G] play with your frog.
 
-[G] *F* [Am-high] *R* [F] *O* *G*. That's [G] frog.
-[G] *F* [Am-high] *R* [F] *O* *G*. That's [G] frog.
-Is it [G] *D* [Am-high'] *O* [F] *G* noooo! That's [G] dog.
-Is it [G] *H* [Am-high'] *O* [F] *G* noooo! That's [G] hog.
-Is it [G] *J* [Am-high'] *O* [F] *G* noooo! That's [G] jog.
-Is it [G] *SM* [Am-high'] *O* [F] *G* noooo! That's [G] smog.
-It's [G] *F* [Am-high] *R* [F] *O* *G*. That's [G] frog.
+[G] F [Am-high] R [F] O G. That's [G] frog.
+[G] F [Am-high] R [F] O G. That's [G] frog.
+Is it [G] D [Am-high'] O [F] G noooo! That's [G] dog.
+Is it [G] H [Am-high'] O [F] G noooo! That's [G] hog.
+Is it [G] J [Am-high'] O [F] G noooo! That's [G] jog.
+Is it [G] SM [Am-high'] O [F] G noooo! That's [G] smog.
+It's [G] F [Am-high] R [F] O G. That's [G] frog.
 
 You gotta [G] pet your frog. <ribbit, ribbit>
 Give [F] water to your frog. <ribbit, ribbit>
