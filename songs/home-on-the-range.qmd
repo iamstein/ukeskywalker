@@ -11,38 +11,38 @@ added: "2026-12"
 # Waltz time (3/4). Strum: D DU DU
 
 Verse 1:
-Oh, [G] give me a [G7] home, where the [C] buffalo [Cm] roam,
-Where the [G] deer and the [A7] antelope [D7] play,
-Where [G] seldom is [G7] heard a [C] discouraging [Cm] word,
+Oh, [G] give me a [G7] home, where the [C] buffalo [Am] roam,
+Where the [G] deer and the [Am] antelope [D7] play,
+Where [G] seldom is [G7] heard a [C] discouraging [Am] word,
 And the [G] skies are not [D7] cloudy all [G] day.
 
 Chorus:
 [D7] Home, home on the [G] range,
-Where the [Em] deer and the [A7] antelope [D7] play,
-Where [G] seldom is [G7] heard a [C] discouraging [Cm] word,
+Where the [Em] deer and the [Am] antelope [D7] play,
+Where [G] seldom is [G7] heard a [C] discouraging [Am] word,
 And the [G] skies are not [D7] cloudy all [G] day.
 
 Verse 2:
-How [G] often at [G7] night, when the [C] heavens are [Cm] bright
-With the [G] light from the [A7] glittering [D7] stars,
-Have I [G] stood here a-[G7]-mazed, and [C] asked as I [Cm] gazed
+How [G] often at [G7] night, when the [C] heavens are [Am] bright
+With the [G] light from the [Am] glittering [D7] stars,
+Have I [G] stood here a-[G7]-mazed, and [C] asked as I [Am] gazed
 If their [G] glory ex-[D7]-ceeds that of [G] ours.
 
 Chorus:
 [D7] Home, home on the [G] range,
-Where the [Em] deer and the [A7] antelope [D7] play,
-Where [G] seldom is [G7] heard a [C] discouraging [Cm] word,
+Where the [Em] deer and the [Am] antelope [D7] play,
+Where [G] seldom is [G7] heard a [C] discouraging [Am] word,
 And the [G] skies are not [D7] cloudy all [G] day.
 
 Verse 3:
-Where the [G] air is so [G7] pure, and the [C] zephyrs so [Cm] free,
-And the [G] breezes so [A7] balmy and [D7] light,
-That I [G] would not ex-[G7]-change my [C] home on the [Cm] range
+Where the [G] air is so [G7] pure, and the [C] zephyrs so [Am] free,
+And the [G] breezes so [Am] balmy and [D7] light,
+That I [G] would not ex-[G7]-change my [C] home on the [Am] range
 For [G] all of the [D7] cities so [G] bright.
 
 Chorus:
 [D7] Home, home on the [G] range,
-Where the [Em] deer and the [A7] antelope [D7] play,
-Where [G] seldom is [G7] heard a [C] discouraging [Cm] word,
+Where the [Em] deer and the [Am] antelope [D7] play,
+Where [G] seldom is [G7] heard a [C] discouraging [Am] word,
 And the [G] skies are not [D7] cloudy all [G] day.
 ```
