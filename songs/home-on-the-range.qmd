@@ -1,0 +1,48 @@
+---
+title: "Home On The Range"
+sort_title: "Home On The Range"
+artist: "Brewster Higley & Daniel Kelley"
+key: "G"
+libraries: ["all", "kids"]
+added: "2026-12"
+---
+
+```{.song}
+# Waltz time (3/4). Strum: D DU DU
+
+Verse 1:
+Oh, [G] give me a [G7] home, where the [C] buffalo [Cm] roam,
+Where the [G] deer and the [A7] antelope [D7] play,
+Where [G] seldom is [G7] heard a [C] discouraging [Cm] word,
+And the [G] skies are not [D7] cloudy all [G] day.
+
+Chorus:
+[D7] Home, home on the [G] range,
+Where the [Em] deer and the [A7] antelope [D7] play,
+Where [G] seldom is [G7] heard a [C] discouraging [Cm] word,
+And the [G] skies are not [D7] cloudy all [G] day.
+
+Verse 2:
+How [G] often at [G7] night, when the [C] heavens are [Cm] bright
+With the [G] light from the [A7] glittering [D7] stars,
+Have I [G] stood here a-[G7]-mazed, and [C] asked as I [Cm] gazed
+If their [G] glory ex-[D7]-ceeds that of [G] ours.
+
+Chorus:
+[D7] Home, home on the [G] range,
+Where the [Em] deer and the [A7] antelope [D7] play,
+Where [G] seldom is [G7] heard a [C] discouraging [Cm] word,
+And the [G] skies are not [D7] cloudy all [G] day.
+
+Verse 3:
+Where the [G] air is so [G7] pure, and the [C] zephyrs so [Cm] free,
+And the [G] breezes so [A7] balmy and [D7] light,
+That I [G] would not ex-[G7]-change my [C] home on the [Cm] range
+For [G] all of the [D7] cities so [G] bright.
+
+Chorus:
+[D7] Home, home on the [G] range,
+Where the [Em] deer and the [A7] antelope [D7] play,
+Where [G] seldom is [G7] heard a [C] discouraging [Cm] word,
+And the [G] skies are not [D7] cloudy all [G] day.
+```
