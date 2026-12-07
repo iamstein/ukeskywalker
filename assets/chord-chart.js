@@ -11,7 +11,7 @@
     const instrument = box.dataset.instrument || "ukulele";
     const head = COLUMNS.map(([, t]) => `<th scope="col">${t}</th>`).join("");
     const rows = S.ROOTS.map((r) => {
-      const cells = COLUMNS.map(([q]) => `<td>${S.svg(r + q, instrument, { scale: instrument === "guitar" ? 0.8 : 1 }) || ""}</td>`).join("");
+      const cells = COLUMNS.map(([q]) => `<td>${S.svg(r + q, instrument, { scale: instrument === "guitar" ? 0.8 : 0.9 }) || ""}</td>`).join("");
       return `<tr id="${r.replace("#", "sharp")}"><th scope="row">${ROOT_NAMES[r] || r}</th>${cells}</tr>`;
     }).join("");
     box.innerHTML = `<table class="chord-chart-table"><thead><tr><th></th>${head}</tr></thead><tbody>${rows}</tbody></table>`;

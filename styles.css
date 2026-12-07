@@ -27,15 +27,9 @@
 /* Lines written with "| " in markdown: leave a gap before the next paragraph. */
 .line-block { margin-bottom: 1rem; }
 
-/* Chord diagrams (assets/chord-shapes.js): chart pages and song pop-ups. */
+/* Chord diagrams (assets/chord-shapes.js): chart pages and song pop-ups.
+   The drawing colours itself with currentColor, so this only sets the colour. */
 .chord-diagram { color: var(--bs-body-color); overflow: visible; }
-.chord-diagram .cd-name { font: 600 11px var(--bs-body-font-family); fill: currentColor; }
-.chord-diagram .cd-base { font: 9px var(--bs-body-font-family); fill: var(--bs-secondary-color); }
-.chord-diagram .cd-mark { font: 10px var(--bs-body-font-family); fill: var(--bs-secondary-color); }
-.chord-diagram .cd-string, .chord-diagram .cd-fret { stroke: var(--bs-secondary-color); stroke-width: 1; }
-.chord-diagram .cd-nut { stroke: currentColor; stroke-width: 3; }
-.chord-diagram .cd-dot { fill: currentColor; }
-.chord-diagram .cd-open { fill: none; stroke: currentColor; stroke-width: 1.2; }
 
 .chord-chart { overflow-x: auto; margin: 1rem 0; }
 .chord-chart-table { border-collapse: collapse; }

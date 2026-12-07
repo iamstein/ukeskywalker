@@ -56,6 +56,7 @@
       chords.forEach((c) => { c.textContent = C.transposeChord(c.dataset.chord, shift, spell); });
       select.value = key;
       song.dataset.key = key;
+      song.dispatchEvent(new Event("keychange"));
     };
     select.addEventListener("change", () => setKey(select.value));
     const down = el("button", { type: "button", class: "btn btn-sm btn-outline-primary", "aria-label": "Down a semitone", text: "−" });
@@ -99,10 +100,41 @@
     const pick = el("select", { class: "form-select form-select-sm", id: "instrument-select", "aria-label": "Chord pictures for" });
     [["ukulele", "Ukulele"], ["guitar", "Guitar"]].forEach(([v, t]) => pick.appendChild(el("option", { value: v, text: t })));
     pick.value = instrument;
-    pick.addEventListener("change", () => { instrument = pick.value; save("instrument", instrument); hide(); });
+    pick.addEventListener("change", () => { instrument = pick.value; save("instrument", instrument); hide(); drawAll(); });
+
+    // "All chords": a picture of every chord in the song, above the song.
+    // Off unless switched on; the choice is remembered.
+    const allSwitch = el("input", { type: "checkbox", role: "switch", id: "all-chords-switch", class: "form-check-input" });
+    allSwitch.checked = load("allchords", "off") === "on";
+    allSwitch.addEventListener("change", () => { save("allchords", allSwitch.checked ? "on" : "off"); drawAll(); });
     bar.appendChild(el("div", { class: "song-tool song-instrument" }, [
       el("label", { for: "instrument-select", text: "Chord pictures" }), pick,
+      el("div", { class: "form-check form-switch" }, [
+        allSwitch, el("label", { class: "form-check-label", for: "all-chords-switch", text: "All at top" }),
+      ]),
     ]));
+
+    const strip = el("div", { class: "song-chord-strip", "aria-label": "Chords in this song" });
+    song.parentNode.insertBefore(strip, song);
+    function drawAll() {
+      strip.hidden = !allSwitch.checked;
+      if (strip.hidden) { strip.innerHTML = ""; return; }
+      // Each chord once, in the order the song first plays it, spelled as
+      // in the key chosen. Andy's marks after a chord (C', Em3) are dropped.
+      const seen = new Set();
+      const pics = [];
+      chords.forEach((c) => c.textContent.split(/[,;\s]+/).filter(Boolean).forEach((name) => {
+        const parsed = S.parse(name);
+        const label = parsed ? S.label(parsed) : name;
+        if (seen.has(label)) return;
+        seen.add(label);
+        const pic = S.svg(label, instrument);
+        if (pic) pics.push(pic);
+      }));
+      strip.innerHTML = pics.join("");
+    }
+    song.addEventListener("keychange", drawAll);
+    drawAll();
 
     const pop = el("div", { class: "chord-pop", role: "tooltip" });
     pop.hidden = true;

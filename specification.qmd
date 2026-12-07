@@ -87,7 +87,7 @@ _filters/song-count.lua   # home page: []{.song-count} -> number of song files, 
 assets/chords.js          # chord parsing and transposing, shared by tools and song pages
 assets/chord-shapes.js    # ukulele and guitar fingerings, drawn as SVG diagrams
 assets/chord-chart.js     # chord chart pages
-assets/song.js            # song toolbar: chords (inline/above/off), melody, key, chord pictures on hover
+assets/song.js            # song toolbar: chords (inline/above/off), melody, key, chord pictures on hover and (switched on) all at top
 assets/song.css           # screen and print layout for song pages
 assets/songbook.css       # screen and print layout for printable sheets
 assets/compressor.js

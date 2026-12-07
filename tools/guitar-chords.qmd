@@ -6,7 +6,7 @@ aliases:
 format:
   html:
     grid:
-      body-width: 1100px
+      body-width: 1250px
 include-after-body:
   - text: |
       <script src="../assets/chord-shapes.js"></script>

@@ -193,7 +193,10 @@
     return f ? { chord: c, frets: f } : null;
   }
 
-  // An SVG chord diagram. Strings run top to bottom, low string on the left.
+  // An SVG chord diagram, drawn like a printed chord chart: the name centred
+  // on top, ○ and × above the nut, the strings running down (low string on
+  // the left), the frets across, and a dot where each finger goes. Colours are
+  // set on the drawing itself (currentColor), so it needs no stylesheet.
   function svg(name, instrument, opts) {
     opts = opts || {};
     const s = shape(name, instrument);
@@ -204,25 +207,31 @@
     const fretted = f.filter((x) => x > 0);
     const hi = fretted.length ? Math.max(...fretted) : 0;
     const lo = fretted.length ? Math.min(...fretted) : 0;
-    const rows = 4;
+    const rows = instrument === "guitar" ? 5 : 4;
     const base = hi <= rows ? 1 : lo; // first fret shown
-    const gap = 14, fretH = 16, left = 16, top = 36;
-    const width = left * 2 + gap * (n - 1), height = top + fretH * rows + 10;
-    const x = (i) => left + gap * i;
+    const gap = instrument === "guitar" ? 14 : 16, fretH = 18, side = 26, top = 38;
+    const gridW = gap * (n - 1), gridH = fretH * rows;
+    const width = side * 2 + gridW, height = top + gridH + 6;
+    const x = (i) => side + gap * i;
     const y = (fr) => top + fretH * (fr - base) + fretH / 2;
+    const mid = side + gridW / 2;
+    const dotR = 5.5;
+    const ink = 'stroke="currentColor"';
     const out = [];
     out.push(`<svg class="chord-diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width * (opts.scale || 1)}" height="${height * (opts.scale || 1)}" role="img" aria-label="${esc(title)} on ${instrument}: ${f.map((v) => (v === null ? "x" : v)).join(" ")}">`);
-    out.push(`<text x="${width / 2}" y="12" class="cd-name" text-anchor="middle">${esc(title)}</text>`);
-    // Nut, frets, strings.
-    out.push(`<line x1="${x(0)}" y1="${top}" x2="${x(n - 1)}" y2="${top}" class="${base === 1 ? "cd-nut" : "cd-fret"}"/>`);
-    for (let r = 1; r <= rows; r++) {
-      out.push(`<line x1="${x(0)}" y1="${top + fretH * r}" x2="${x(n - 1)}" y2="${top + fretH * r}" class="cd-fret"/>`);
+    out.push(`<text x="${mid}" y="17" text-anchor="middle" font-size="17" font-weight="600" fill="currentColor">${esc(title)}</text>`);
+    // Frets across, strings down, and the nut (a thick line) when the
+    // picture starts at the first fret.
+    for (let r = 0; r <= rows; r++) {
+      out.push(`<line x1="${x(0)}" y1="${top + fretH * r}" x2="${x(n - 1)}" y2="${top + fretH * r}" ${ink} stroke-width="1" stroke-opacity="0.55"/>`);
     }
     for (let i = 0; i < n; i++) {
-      out.push(`<line x1="${x(i)}" y1="${top}" x2="${x(i)}" y2="${top + fretH * rows}" class="cd-string"/>`);
+      out.push(`<line x1="${x(i)}" y1="${top}" x2="${x(i)}" y2="${top + gridH}" ${ink} stroke-width="1.2" stroke-opacity="0.75"/>`);
     }
-    if (base > 1) {
-      out.push(`<text x="${x(0) - 6}" y="${y(base) + 4}" class="cd-base" text-anchor="end">${base}</text>`);
+    if (base === 1) {
+      out.push(`<line x1="${x(0) - 0.6}" y1="${top - 1.5}" x2="${x(n - 1) + 0.6}" y2="${top - 1.5}" ${ink} stroke-width="4"/>`);
+    } else {
+      out.push(`<text x="${x(0) - 7}" y="${y(base) + 4}" text-anchor="end" font-size="12" fill="currentColor">${base}fr</text>`);
     }
     // A barre: one finger across the lowest fret, from a string to the
     // highest string, with nothing lower or open in between. Drawn when the
@@ -235,16 +244,17 @@
       const together = at[at.length - 1] - first === at.length - 1;
       const needed = fretted.length > 4 || together;
       if (at.length >= 2 && at[at.length - 1] === n - 1 && across && needed && (instrument !== "guitar" || n - 1 - first >= 3)) {
-        out.push(`<rect x="${x(first) - 5}" y="${y(lo) - 5}" width="${x(n - 1) - x(first) + 10}" height="10" rx="5" class="cd-dot"/>`);
+        out.push(`<rect x="${x(first) - dotR}" y="${y(lo) - dotR}" width="${x(n - 1) - x(first) + 2 * dotR}" height="${2 * dotR}" rx="${dotR}" fill="currentColor"/>`);
       }
     }
     f.forEach((v, i) => {
       if (v === null) {
-        out.push(`<text x="${x(i)}" y="${top - 5}" class="cd-mark" text-anchor="middle">×</text>`);
+        const c = 3.5, cy = top - 11;
+        out.push(`<path d="M${x(i) - c} ${cy - c}L${x(i) + c} ${cy + c}M${x(i) + c} ${cy - c}L${x(i) - c} ${cy + c}" ${ink} stroke-width="1.5" fill="none"/>`);
       } else if (v === 0) {
-        out.push(`<circle cx="${x(i)}" cy="${top - 9}" r="3.5" class="cd-open"/>`);
+        out.push(`<circle cx="${x(i)}" cy="${top - 11}" r="4" ${ink} stroke-width="1.5" fill="none"/>`);
       } else {
-        out.push(`<circle cx="${x(i)}" cy="${y(v)}" r="5" class="cd-dot"/>`);
+        out.push(`<circle cx="${x(i)}" cy="${y(v)}" r="${dotR}" fill="currentColor"/>`);
       }
     });
     out.push("</svg>");

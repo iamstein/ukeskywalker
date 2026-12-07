@@ -121,3 +121,8 @@
 }
 .chord-pop[hidden] { display: none; }
 @media print { .chord-pop { display: none !important; } }
+
+/* All chords in the song, above it ("All at top" in the toolbar). */
+.song-instrument .form-check { margin: 0 0 0 0.5rem; }
+.song-chord-strip { display: flex; flex-wrap: wrap; gap: 0.25rem 0.75rem; margin: 0 0 1.25rem; }
+.song-chord-strip[hidden], .song-chord-strip:has(+ .song.no-chords) { display: none; }
