@@ -47,4 +47,4 @@ Each song is one file in the `songs/` folder.
 ## Andy's other websites
 
 - [TrinityMetrics.com](https://trinitymetrics.com), Andy's pharmacometrics website
-- [BElementarySchool.com](https://belementaryschool.com)
+- [BelementarySchool.com](https://belementaryschool.com), for learning about music and practicing
