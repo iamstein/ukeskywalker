@@ -47,6 +47,12 @@ website:
             text: Sanctuary Boston Oct 2026 Retreat
           - href: libraries/sanctuary-boston-song-ideas.qmd
             text: Sanctuary Boston Song Ideas
+      - text: Chord Charts
+        menu:
+          - href: tools/ukulele-chords.qmd
+            text: Ukulele Chords
+          - href: tools/guitar-chords.qmd
+            text: Guitar Chords
       - href: tools/compressor.qmd
         text: Compressor
       - href: tools/transposer.qmd

@@ -90,4 +90,61 @@
       el("span", { class: "song-tool-label", text: "Chords" }), group,
     ]), bar.firstChild);
   }
+
+  // ---- chord pictures: point at a chord (or tap it) to see how to play it ----
+  const S = window.ChordShapes;
+  if (chords.length && S) {
+    let instrument = load("instrument", "ukulele");
+    if (!["ukulele", "guitar"].includes(instrument)) instrument = "ukulele";
+    const pick = el("select", { class: "form-select form-select-sm", id: "instrument-select", "aria-label": "Chord pictures for" });
+    [["ukulele", "Ukulele"], ["guitar", "Guitar"]].forEach(([v, t]) => pick.appendChild(el("option", { value: v, text: t })));
+    pick.value = instrument;
+    pick.addEventListener("change", () => { instrument = pick.value; save("instrument", instrument); hide(); });
+    bar.appendChild(el("div", { class: "song-tool song-instrument" }, [
+      el("label", { for: "instrument-select", text: "Chord pictures" }), pick,
+    ]));
+
+    const pop = el("div", { class: "chord-pop", role: "tooltip" });
+    pop.hidden = true;
+    document.body.appendChild(pop);
+    let current = null;
+
+    function show(chord) {
+      // "G,F,C" shows three pictures.
+      const pics = chord.textContent.split(/[,;\s]+/).filter(Boolean)
+        .map((name) => S.svg(name, instrument, { scale: 1.3 })).filter(Boolean);
+      if (!pics.length) { hide(); return; }
+      pop.innerHTML = pics.join("");
+      pop.hidden = false;
+      current = chord;
+      const r = chord.getBoundingClientRect();
+      const w = pop.offsetWidth, h = pop.offsetHeight;
+      let left = r.left + r.width / 2 - w / 2;
+      left = Math.max(8, Math.min(left, document.documentElement.clientWidth - w - 8));
+      // Below the chord, or above it if there is no room.
+      let top = r.bottom + 6;
+      if (top + h > window.innerHeight && r.top - h - 6 > 0) top = r.top - h - 6;
+      pop.style.left = left + window.scrollX + "px";
+      pop.style.top = top + window.scrollY + "px";
+    }
+    function hide() { pop.hidden = true; current = null; }
+
+    song.addEventListener("pointerover", (e) => {
+      if (e.pointerType !== "mouse") return;
+      const c = e.target.closest(".chord");
+      if (c) show(c);
+    });
+    song.addEventListener("pointerout", (e) => {
+      if (e.pointerType !== "mouse") return;
+      const c = e.target.closest(".chord");
+      if (c && !c.contains(e.relatedTarget)) hide();
+    });
+    // Touch screens: tap a chord to show it, tap anywhere else to close.
+    document.addEventListener("click", (e) => {
+      const c = e.target.closest && e.target.closest(".song .chord");
+      if (c && c !== current) show(c); else if (!pop.contains(e.target)) hide();
+    });
+    window.addEventListener("scroll", () => { if (current && !current.matches(":hover")) hide(); }, { passive: true });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") hide(); });
+  }
 })();

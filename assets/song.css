@@ -102,3 +102,22 @@
   .song .chord { color: #000; }
   main.content { margin-top: 0 !important; }
 }
+
+/* Chord pictures: point at a chord to see it. Built by assets/song.js. */
+.song .chord { cursor: help; }
+.song-instrument { display: flex; align-items: center; gap: 0.35rem; }
+.song-instrument select { width: auto; }
+.chord-pop {
+  position: absolute;
+  z-index: 1050;
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.4rem 0.5rem 0.2rem;
+  background: var(--bs-body-bg);
+  border: 1px solid var(--bs-border-color);
+  border-radius: 0.4rem;
+  box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.15);
+  pointer-events: none;
+}
+.chord-pop[hidden] { display: none; }
+@media print { .chord-pop { display: none !important; } }

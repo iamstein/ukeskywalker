@@ -1,0 +1,26 @@
+---
+title: "Ukulele Chord Chart"
+toc: false
+aliases:
+  - /ukulele-chords
+format:
+  html:
+    grid:
+      body-width: 1100px
+include-after-body:
+  - text: |
+      <script src="../assets/chord-shapes.js"></script>
+      <script src="../assets/chord-chart.js"></script>
+---
+
+Each picture is the neck held upright, facing you: the lines running down are
+the strings, G C E A from left to right, and the lines across are the frets. A dot is
+where a finger goes, ○ is a string played open and × is a string not played. A
+number on the left is the fret the picture starts at; a long bar is one finger
+held across several strings. See also the [guitar chord chart](guitar-chords.qmd).
+
+On a song page, point at a chord (or tap it on a phone) to see its picture.
+
+```{=html}
+<div class="chord-chart" data-instrument="ukulele"></div>
+```

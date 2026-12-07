@@ -26,3 +26,23 @@
 
 /* Lines written with "| " in markdown: leave a gap before the next paragraph. */
 .line-block { margin-bottom: 1rem; }
+
+/* Chord diagrams (assets/chord-shapes.js): chart pages and song pop-ups. */
+.chord-diagram { color: var(--bs-body-color); overflow: visible; }
+.chord-diagram .cd-name { font: 600 11px var(--bs-body-font-family); fill: currentColor; }
+.chord-diagram .cd-base { font: 9px var(--bs-body-font-family); fill: var(--bs-secondary-color); }
+.chord-diagram .cd-mark { font: 10px var(--bs-body-font-family); fill: var(--bs-secondary-color); }
+.chord-diagram .cd-string, .chord-diagram .cd-fret { stroke: var(--bs-secondary-color); stroke-width: 1; }
+.chord-diagram .cd-nut { stroke: currentColor; stroke-width: 3; }
+.chord-diagram .cd-dot { fill: currentColor; }
+.chord-diagram .cd-open { fill: none; stroke: currentColor; stroke-width: 1.2; }
+
+.chord-chart { overflow-x: auto; margin: 1rem 0; }
+.chord-chart-table { border-collapse: collapse; }
+.chord-chart-table th { font-size: 0.85rem; font-weight: 600; padding: 0.25rem 0.4rem; text-align: center; white-space: nowrap; }
+.chord-chart-table tbody th { text-align: right; padding-right: 0.75rem; }
+.chord-chart-table td { padding: 0.25rem 0.1rem; text-align: center; vertical-align: top; }
+.chord-chart-table tbody tr { border-top: 1px solid var(--bs-border-color); }
+@media print {
+  .chord-chart-table tbody tr { break-inside: avoid; }
+}
