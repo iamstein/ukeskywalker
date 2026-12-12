@@ -40,3 +40,12 @@
 @media print {
   .chord-chart-table tbody tr { break-inside: avoid; }
 }
+
+/* Sanctuary Boston YouTube page: tables sorted and filtered by assets/video-table.js. */
+.video-filter { max-width: 28rem; margin: 0.5rem 0 0.75rem; }
+.video-table th[role="button"] { cursor: pointer; white-space: nowrap; user-select: none; }
+.video-table th[role="button"]::after { content: " \2195"; opacity: 0.35; }
+.video-table th[aria-sort="ascending"]::after { content: " \25B2"; opacity: 1; }
+.video-table th[aria-sort="descending"]::after { content: " \25BC"; opacity: 1; }
+.video-table td[data-sort]:not(:first-child):not(:nth-child(2)) { white-space: nowrap; }
+.video-table td { vertical-align: top; }

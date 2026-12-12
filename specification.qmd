@@ -40,7 +40,7 @@ The navbar, left to right:
 | Tab | Page | Content |
 |---|---|---|
 | Songs | `index.qmd` | Every song, A–Z, in a searchable, sortable table |
-| Libraries | menu | All Songs, Spiritual Songs, Kid Songs, Trendy Wendy and the Yeastbombs, Andy Originals, Andy and Michelle Originals, Sanctuary Boston Oct 2026 Retreat (a printable song sheet), Sanctuary Boston Song Ideas (notes on songs Andy might lead) |
+| Libraries | menu | All Songs, Spiritual Songs, Kid Songs, Trendy Wendy and the Yeastbombs, Andy Originals, Andy and Michelle Originals, Sanctuary Boston Oct 2026 Retreat (a printable song sheet), Sanctuary Boston Song Ideas (notes on songs Andy might lead), Sanctuary Boston on YouTube (every video on the channel, with views) |
 | Compressor | `tools/compressor.qmd` | Chords-over-lyrics in, inline `[C]` chords out |
 | Transposer | `tools/transposer.qmd` | Paste a song, pick a new key |
 | About | page | `about.qmd`: what the site is, how to read a song page and the melody numbers. This specification is not in the navbar; it is at `specification.html` and in the repo. |
@@ -75,6 +75,7 @@ _notes/                   # working notes kept in the repo, not on the site
 libraries/<name>.qmd      # one listing page per library
 libraries/sanctuary-boston-2026-10-retreat.qmd  # printable song sheet; its songbook: list names the songs
 libraries/sanctuary-boston-song-ideas.qmd       # notes on songs Andy might lead; plain text, not song files
+libraries/sanctuary-boston-youtube.qmd          # every video on the Sanctuary Boston channel; built by the script below
 tools/compressor.qmd
 tools/transposer.qmd
 tools/ukulele-chords.qmd   # chord chart, drawn by assets/chord-chart.js
@@ -96,10 +97,14 @@ styles.css                # site-wide styles
 _scripts/import_sheet.py  # sheet -> data/songs.csv
 _scripts/import_docs.py   # Google Docs -> songs/<slug>.qmd
 _scripts/make_pdfs.sh     # prints each song sheet to PDF after rendering
+_scripts/import_sanctuary_youtube.py  # Sanctuary Boston channel -> data/sanctuary-youtube.csv and its page
 data/songs.csv            # snapshot of the sheet, committed
 data/raw/                 # raw Doc exports, not committed
 data/import-report.md     # what the import could not read cleanly
 data/import-hashes.csv    # what the import wrote, so it can tell hand edits apart
+data/sanctuary-youtube.csv        # one row per channel video: kind, song, date, views
+data/sanctuary-youtube-fixes.csv  # hand corrections to what the script reads from titles
+assets/video-table.js     # sorting and filtering for the YouTube page's tables
 .github/workflows/publish.yml
 ```
 
