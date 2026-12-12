@@ -291,10 +291,33 @@ def cell(text, sort=None):
 
 
 def table(table_id, headers, rows):
-    head = "".join(f'<th data-type="{t}">{esc(h)}</th>' for h, t in headers)
+    head = "".join(f'<th data-type="{t}"' + (' aria-label="Play"' if t == "none" else "") + f'>{esc(h)}</th>'
+                   for h, t in headers)
     body = "\n".join("<tr>" + "".join(r) + "</tr>" for r in rows)
-    return (f'<table id="{table_id}" class="table table-striped table-hover table-sm video-table">\n'
-            f"<thead><tr>{head}</tr></thead>\n<tbody>\n{body}\n</tbody>\n</table>")
+    return (f'<div class="video-table-wrap">\n'
+            f'<table id="{table_id}" class="table table-striped table-hover table-sm video-table" '
+            f'data-quarto-disable-processing="true">\n'
+            f"<thead><tr>{head}</tr></thead>\n<tbody>\n{body}\n</tbody>\n</table>\n</div>")
+
+
+def play_cell(row, label=None):
+    """A ▶ button for the player in assets/video-player.js."""
+    title = row["song"] or "Worship gathering"
+    d = nice_date(row["service_date"] or row["published"])
+    return cell(f'<button type="button" class="play-btn" data-vid="{esc(row["id"])}" '
+                f'data-title="{esc(title)}" data-date="{esc(("Sung " if row["kind"] == "song" else "") + d)}" '
+                f'aria-label="Play {esc(title)}" title="Play">▶</button>')
+
+
+def controls(table_id, placeholder, noun):
+    """Filter box and Play buttons above a table."""
+    return f"""```{{=html}}
+<div class="video-controls">
+<input type="search" class="form-control video-filter" data-table="{table_id}" placeholder="{esc(placeholder)}">
+<button type="button" class="btn btn-sm btn-primary play-all" data-table="{table_id}">▶ Play {noun}</button>
+<button type="button" class="btn btn-sm btn-outline-primary play-all" data-table="{table_id}" data-shuffle="1">Shuffle</button>
+</div>
+```"""
 
 
 def date_cell(row):
@@ -324,6 +347,7 @@ def build_page(rows, as_of):
         svc = services.get(r["service_date"])
         page = site_page(pages, r)
         song_rows.append([
+            play_cell(r),
             cell(watch(r["id"], r["song"]), key(r["song"])),
             cell(esc(r["artist"])),
             date_cell(r),
@@ -335,11 +359,17 @@ def build_page(rows, as_of):
     svc_rows = []
     for r in sorted((r for r in rows if r["kind"] == "service"),
                     key=lambda r: r["service_date"] or r["published"], reverse=True):
-        sung = [s for s in songs if s["service_date"] and s["service_date"] == r["service_date"]]
+        sung = sorted((s for s in songs if s["service_date"] and s["service_date"] == r["service_date"]),
+                      key=lambda s: s["song"])
+        play = (f'<button type="button" class="btn btn-sm btn-outline-primary play-set" '
+                f'data-vids="{" ".join(esc(s["id"]) for s in sung)}" '
+                f'aria-label="Play the songs from {esc(nice_date(r["service_date"]))}">▶ Songs</button>'
+                if sung else "")
         svc_rows.append([
+            cell(play),
             date_cell(r),
             cell(watch(r["id"], r["song"] or "Worship gathering"), r["song"]),
-            cell(" · ".join(watch(s["id"], s["song"]) for s in sorted(sung, key=lambda s: s["song"]))),
+            cell(" · ".join(watch(s["id"], s["song"]) for s in sung)),
             cell(length(r["seconds"]), r["seconds"]),
             views(r),
         ])
@@ -348,6 +378,7 @@ def build_page(rows, as_of):
     for r in sorted((r for r in rows if r["kind"] == "other"),
                     key=lambda r: r["service_date"] or r["published"], reverse=True):
         other_rows.append([
+            play_cell(r),
             date_cell(r),
             cell(watch(r["id"], r["song"]), r["song"].lower()),
             cell(length(r["seconds"]), r["seconds"]),
@@ -364,6 +395,7 @@ format:
     include-after-body:
       - text: |
           <script src="../assets/video-table.js"></script>
+          <script src="../assets/video-player.js"></script>
 ---
 
 <!-- Built by _scripts/import_sanctuary_youtube.py from data/sanctuary-youtube.csv
@@ -381,12 +413,19 @@ video, and **Full service** links to the whole gathering it was sung in, when
 that is on the channel too. **Chords** links to the song's page on this site.
 Type in a box to filter its table; click a column heading to sort.
 
+**Listening here.** Press ▶ beside a song, or **Play songs** to play every song
+the table shows, top to bottom; filter or sort first to choose what plays.
+**▶ Songs** beside a gathering plays the songs sung that night. Only songs play
+unless you press play in the reflections table. A small player stays in the
+corner while you scroll. On a phone it plays while this page is open and the
+screen is on.
+
 ## Songs
 
-<input type="search" class="form-control video-filter" data-table="song-videos" placeholder="Filter songs by title, artist or date">
+{controls("song-videos", "Filter songs by title, artist or date", "songs")}
 
 ```{{=html}}
-{table("song-videos", [("Song", "text"), ("Artist", "text"), ("Sung", "text"),
+{table("song-videos", [("", "none"), ("Song", "text"), ("Artist", "text"), ("Sung", "text"),
                   ("Views", "number"), ("Gathering", "text"), ("This site", "text")], song_rows)}
 ```
 
@@ -395,16 +434,16 @@ Type in a box to filter its table; click a column heading to sort.
 <input type="search" class="form-control video-filter" data-table="service-videos" placeholder="Filter services by theme, song or date">
 
 ```{{=html}}
-{table("service-videos", [("Date", "text"), ("Theme", "text"), ("Songs from this gathering", "text"),
+{table("service-videos", [("", "none"), ("Date", "text"), ("Theme", "text"), ("Songs from this gathering", "text"),
                      ("Length", "number"), ("Views", "number")], svc_rows)}
 ```
 
 ## Reflections and other videos
 
-<input type="search" class="form-control video-filter" data-table="other-videos" placeholder="Filter by title or date">
+{controls("other-videos", "Filter by title or date", "these")}
 
 ```{{=html}}
-{table("other-videos", [("Date", "text"), ("Video", "text"), ("Length", "number"),
+{table("other-videos", [("", "none"), ("Date", "text"), ("Video", "text"), ("Length", "number"),
                   ("Views", "number")], other_rows)}
 ```
 """

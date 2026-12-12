@@ -13,6 +13,7 @@
   document.querySelectorAll("table.video-table").forEach(function (table) {
     var body = table.tBodies[0];
     table.querySelectorAll("thead th").forEach(function (th, i) {
+      if (th.getAttribute("data-type") === "none") return;   // the play column
       th.setAttribute("role", "button");
       th.setAttribute("tabindex", "0");
       th.title = "Sort by " + th.textContent;
