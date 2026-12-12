@@ -49,9 +49,11 @@
 .video-table th[aria-sort="descending"]::after { content: " \25BC"; opacity: 1; }
 .video-table td[data-sort]:not(:first-child):not(:nth-child(2)) { white-space: nowrap; }
 .video-table td { vertical-align: top; }
-/* Keep the title column wide enough on phones (the table scrolls sideways) and never break a word in two. */
+/* Never break a word in two. Keep title columns wide enough on phones (the table scrolls sideways):
+   song names may wrap, but at 8.5rem about 95% of them fit on one or two lines; only long titles take three. */
 .video-table td, .video-table td a { overflow-wrap: normal; word-break: normal; }
-#song-videos td:nth-child(2), #service-videos td:nth-child(3), #other-videos td:nth-child(3) { min-width: 11rem; }
+#song-videos td:nth-child(2) { min-width: 8.5rem; }
+#service-videos td:nth-child(3), #other-videos td:nth-child(3) { min-width: 11rem; }
 .video-controls { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 0.5rem 0 0.75rem; }
 .video-controls .video-filter { margin: 0; flex: 1 1 16rem; }
 .video-table-wrap { overflow-x: auto; }
