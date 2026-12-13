@@ -2,7 +2,7 @@
 --
 -- A ```{.song} block becomes HTML: one row per line, lyrics with chords on the
 -- left and melody on the right. The song's details from the front matter
--- (artist, key, Andy's voice, links) go in a box above it. assets/song.js
+-- (artist, key, voice range, links) go in a box above it. assets/song.js
 -- adds the toolbar: chords (inline, above, off), melody switch and key menu.
 
 local R = dofile(pandoc.path.join({ pandoc.path.directory(PANDOC_SCRIPT_FILE), "song-render.lua" }))
@@ -35,7 +35,7 @@ local function details(meta)
   end
   local low, high = str(meta.voice_low), str(meta.voice_high)
   if low or high then
-    add("Andy's Voice", esc(low or "?") .. "–" .. esc(high or "?"))
+    add("Voice", esc(low or "?") .. "–" .. esc(high or "?"))
   end
   if str(meta.difficulty) then add("Difficulty", esc(str(meta.difficulty))) end
   local links = {}

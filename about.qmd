@@ -16,7 +16,7 @@ switch between Inline, Above (chords over the lyrics) and Off (lyrics only).
 The key menu at the top of each song changes the key. The song's own key and
 any other keys Andy plays it in come first.
 
-**Andy's Voice** is the lowest and highest note Andy sings in the song, in
+**Voice** is the lowest and highest note Andy sings in the song, in
 scientific pitch notation, where C4 is middle C.
 
 ## The melody numbers

@@ -166,7 +166,7 @@ a one-line script if they turn out to be unused.
 
 `voice_low` and `voice_high` are the lowest and highest notes Andy sings in
 the song, in scientific pitch notation, where C4 is middle C and the number
-goes up at each C. The song page shows them as "Andy's Voice: E2–E3". The
+goes up at each C. The song page shows them as "Voice: E2–E3". The
 sheet writes them as `2 E`, `3A`, `4 C#`; the import turns `2 E` into `E2`.
 Most rows fall between G2 and E4, a usual range for a lower male voice, which
 suggests the sheet already used this numbering. The import lists every
