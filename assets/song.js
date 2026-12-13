@@ -117,7 +117,12 @@
 
     const strip = el("div", { class: "song-chord-strip", "aria-label": "Chords in this song" });
     song.parentNode.insertBefore(strip, song);
+    // One line under the toolbar saying how to hear the chords.
+    const hint = el("p", { class: "chord-play-hint" });
+    if (window.ChordSound) song.parentNode.insertBefore(hint, strip);
     function drawAll() {
+      hint.innerHTML = allSwitch.checked ? "Tap a chord to hear it."
+        : "Switch on <strong>Show chords at top</strong>, then tap a chord to hear it.";
       strip.hidden = !allSwitch.checked;
       if (strip.hidden) { strip.innerHTML = ""; return; }
       // Each chord once, in the order the song first plays it, spelled as
@@ -137,8 +142,7 @@
           ? `<button type="button" class="chord-play" data-chord="${label.replace(/"/g, "&quot;")}" title="Play ${label.replace(/"/g, "&quot;")}">${pic}</button>`
           : pic);
       }));
-      strip.innerHTML = pics.join("") +
-        (window.ChordSound && pics.length ? '<p class="chord-play-hint">Tap a chord to hear it.</p>' : "");
+      strip.innerHTML = pics.join("");
       if (window.ChordSound && pics.length) window.ChordSound.preload();
     }
     strip.addEventListener("click", (e) => {

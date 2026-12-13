@@ -142,5 +142,6 @@
 .chord-play:focus-visible { outline: 2px solid var(--bs-primary); outline-offset: 1px; }
 .chord-play.is-playing { animation: chord-flash 0.5s ease-out; }
 @keyframes chord-flash { from { background: rgba(var(--bs-primary-rgb), 0.18); } to { background: transparent; } }
-.chord-play-hint { flex-basis: 100%; margin: 0; font-size: 0.8rem; color: var(--bs-secondary-color); }
+.chord-play-hint { margin: -0.5rem 0 0.75rem; font-size: 0.85rem; color: var(--bs-secondary-color); }
+.chord-play-hint:has(+ .song-chord-strip + .song.no-chords) { display: none; }
 @media print { .chord-play-hint { display: none; } }
