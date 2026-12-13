@@ -113,4 +113,5 @@ body.video-player-open { padding-bottom: 290px; }
 .search-tip { position: absolute; pointer-events: none; background: #fff; border: 1px solid #ccc;
   border-radius: 4px; padding: 0.3rem 0.5rem; font-size: 0.85rem; line-height: 1.35; white-space: nowrap;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12); }
+.stats-table th.num, .stats-table td.num { text-align: right; }
 .stats-badge { display: block; max-width: 260px; margin: 0.5rem auto 1rem; }

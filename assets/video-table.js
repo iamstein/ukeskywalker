@@ -1,4 +1,5 @@
-// Sorting and filtering for the tables on the Sanctuary Boston YouTube page.
+// Sorting and filtering for the tables on the Sanctuary Boston YouTube page
+// and the Site Statistics page.
 // Click a column heading to sort by it (again to reverse). Type in the box
 // above a table to show only the rows that contain every word typed.
 (function () {
@@ -19,9 +20,10 @@
       th.title = "Sort by " + th.textContent;
       function sort() {
         var type = th.getAttribute("data-type");
-        // The first click sorts numbers biggest first and text A to Z;
-        // a second click on the same heading reverses it.
-        var first = type === "number" ? -1 : 1;
+        // The first click sorts numbers biggest first and text A to Z, or
+        // smallest first for a heading marked data-first="asc" (such as an
+        // average place, where 1 is best); a second click reverses it.
+        var first = th.getAttribute("data-first") === "asc" ? 1 : type === "number" ? -1 : 1;
         var shown = th.getAttribute("aria-sort") === (first === 1 ? "ascending" : "descending");
         var dir = shown ? -first : first;
         var rows = Array.prototype.slice.call(body.rows);

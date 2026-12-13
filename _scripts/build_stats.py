@@ -59,8 +59,28 @@ def song_title(slug):
     return slug.replace("-", " ").title()
 
 
-def md(s):
-    return str(s).replace("|", "\\|")
+def esc(s):
+    return html.escape(str(s), quote=True)
+
+
+def table(headers, rows):
+    """A table assets/video-table.js can sort: click a heading to sort by it.
+    headers: (title, type) with type text, number or place (a number where
+    smaller is better, so its first click sorts smallest first). rows: lists
+    of (shown text as HTML, sort value or None)."""
+    head = "".join(
+        f'<th data-type="{"number" if t == "place" else t}"'
+        + (' data-first="asc"' if t == "place" else "")
+        + (' class="num"' if t != "text" else "") + f">{esc(h)}</th>" for h, t in headers)
+    body = "\n".join(
+        "<tr>" + "".join(
+            f"<td" + (f' data-sort="{esc(v)}"' if v is not None else "")
+            + (' class="num"' if headers[i][1] != "text" else "") + f">{text}</td>"
+            for i, (text, v) in enumerate(r)) + "</tr>" for r in rows)
+    return ('```{=html}\n<div class="video-table-wrap">\n'
+            '<table class="table table-striped table-hover table-sm video-table stats-table" '
+            'data-quarto-disable-processing="true">\n'
+            f"<thead><tr>{head}</tr></thead>\n<tbody>\n{body}\n</tbody>\n</table>\n</div>\n```")
 
 
 def main(folder):
@@ -89,10 +109,13 @@ def main(folder):
         s["shows"] += num(p["Impressions"])
 
     def song_row(slug, s):
-        return (f"| [{md(song_title(slug))}](../songs/{slug}.html) | {s['shows']:,} | "
-                f"{s['clicks']:,} | {pos(s['pos'])} |")
+        title = song_title(slug)
+        return [(f'<a href="../songs/{esc(slug)}.html">{esc(title)}</a>', title.lower()),
+                (f"{s['shows']:,}", s["shows"]), (f"{s['clicks']:,}", s["clicks"]),
+                (pos(s["pos"]), s["pos"])]
 
-    head = "| Song | Times shown | Clicks | Average place |\n|---|--:|--:|--:|"
+    song_head = [("Song", "text"), ("Times shown", "number"), ("Clicks", "number"),
+                 ("Average place", "place")]
     shown = sorted(songs.items(), key=lambda kv: (-kv[1]["shows"], -kv[1]["clicks"], kv[0]))[:TOP]
     clicked = sorted(((k, v) for k, v in songs.items() if v["clicks"]),
                      key=lambda kv: (-kv[1]["clicks"], -kv[1]["shows"], kv[0]))
@@ -133,10 +156,10 @@ Point at the charts to read a day.
 <details>
 <summary>The numbers, week by week</summary>
 
-| Week of | Times shown | Clicks |
-|---|--:|--:|
 """)
-    out.append("\n".join(f"| {nice(w)} | {v[0]:,} | {v[1]:,} |" for w, v in sorted(weeks.items())))
+    out.append(table([("Week of", "text"), ("Times shown", "number"), ("Clicks", "number")],
+                     [[(nice(w), w), (f"{v[0]:,}", v[0]), (f"{v[1]:,}", v[1])]
+                      for w, v in sorted(weeks.items())]))
     out.append(f"""
 
 </details>
@@ -145,31 +168,32 @@ Point at the charts to read a day.
 
 The song pages that came up most often in Google results.
 **Average place** is where the page sat in the results, on average: 1 is the
-top, and 10 is about the bottom of the first page.
+top, and 10 is about the bottom of the first page. Click a column heading to
+sort by it; click again to reverse.
 
-{head}
 """)
-    out.append("\n".join(song_row(k, v) for k, v in shown))
+    out.append(table(song_head, [song_row(k, v) for k, v in shown]))
     out.append(f"""
 
 ## Songs people clicked
 
 Every song page someone reached from Google: {len(clicked)} songs, {sum(v['clicks'] for _, v in clicked)} clicks.
 
-{head}
 """)
-    out.append("\n".join(song_row(k, v) for k, v in clicked))
+    out.append(table(song_head, [song_row(k, v) for k, v in clicked]))
     out.append("""
 
 ## What people searched for
 
 The searches that showed this site most often.
 
-| Search | Times shown | Clicks | Average place |
-|---|--:|--:|--:|
 """)
-    out.append("\n".join(f"| {md(html.escape(q['Top queries']))} | {num(q['Impressions']):,} | "
-                         f"{num(q['Clicks']):,} | {pos(q['Position'])} |" for q in top_q))
+    out.append(table([("Search", "text"), ("Times shown", "number"), ("Clicks", "number"),
+                      ("Average place", "place")],
+                     [[(esc(q["Top queries"]), q["Top queries"].lower()),
+                       (f"{num(q['Impressions']):,}", num(q["Impressions"])),
+                       (f"{num(q['Clicks']):,}", num(q["Clicks"])),
+                       (pos(q["Position"]), q["Position"])] for q in top_q]))
     out.append("\n")
     OUT.write_text("".join(out), encoding="utf-8")
     print(f"Wrote {OUT}: {len(songs)} songs, {len(chart)} days charted.", file=sys.stderr)
