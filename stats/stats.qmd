@@ -12,9 +12,10 @@ format:
 
 ![The badge Google sent on Dec 11, 2026: 40 clicks from Google Search in 28 days](2026-12-13/2026-12-11-GoogleBadge.png){.stats-badge}
 
-I started ukeskywalker.com site around 2010, mainly to help me organize and access ukulele chord sheets for songs I liked to play.
+I started the ukeskywalker.com site around 2010, mainly to help me organize and access ukulele chord sheets for songs I liked to play.
+
 I received my first ever badge from Google Search on December 11, 2026!  I didn't even know this was a thing.  It seems my site got 40 clicks in the last 28 days and Google deems this site worthy of an email and a badge.  Now I know it doesn't seem like a lot, but if you look at the data longitudinally, you see that I've recently gone from about 1-click per month to 1-click per day.  Thus I fully expect to reach 1-click per second by the end of 2026.  See you on the other side of the uke singularity!
 
-It makes me happy that Metallica "Nothing Else Matters" is one of the songs that's up there!  Asd Smashing Pumpkins "Today" is up there, too!
+It makes me happy that Metallica "Nothing Else Matters" is one of the songs that's up there!  And Smashing Pumpkins "Today" is up there, too!
 
 {{< include _search.md >}}
