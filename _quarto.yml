@@ -6,6 +6,7 @@ project:
     - "songs/**/*.qmd"
     - "libraries/**/*.qmd"
     - "tools/**/*.qmd"
+    - "stats/**/*.qmd"
   resources:
     - "songs/files/**"
     - "assets/*.js"

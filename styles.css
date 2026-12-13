@@ -92,3 +92,25 @@ body.video-player-open { padding-bottom: 290px; }
   .video-player { left: 0; right: 0; bottom: 0; width: auto; border-radius: 0; border-width: 1px 0 0; }
 }
 @media print { .video-player, .play-btn, .video-controls button { display: none; } }
+
+/* Site Statistics page: the Google Search charts (assets/search-chart.js). */
+.search-charts { position: relative; margin: 1rem 0; }
+.search-panel { margin-bottom: 0.75rem; }
+.search-panel svg { display: block; overflow: visible; touch-action: pan-y; }
+.search-panel-title { font-weight: 600; font-size: 0.95rem; }
+.search-grid { stroke: #e6e6e6; stroke-width: 1; }
+.search-grid.is-base { stroke: #9a9a9a; }
+.search-axis { fill: #666; font-size: 12px; }
+.search-line { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.search-line.is-shown { stroke: #f47230; }
+.search-line.is-clicks { stroke: #257de0; }
+.search-dot { stroke: #fff; stroke-width: 2; }
+.search-dot.is-shown { fill: #f47230; }
+.search-dot.is-clicks { fill: #257de0; }
+.search-mark { stroke: #8a8a8a; stroke-width: 1; stroke-dasharray: 4 3; }
+.search-mark-label { fill: #444; font-size: 12px; }
+.search-cross { stroke: #bbb; stroke-width: 1; }
+.search-tip { position: absolute; pointer-events: none; background: #fff; border: 1px solid #ccc;
+  border-radius: 4px; padding: 0.3rem 0.5rem; font-size: 0.85rem; line-height: 1.35; white-space: nowrap;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12); }
+.stats-badge { display: block; max-width: 260px; margin: 0.5rem auto 1rem; }

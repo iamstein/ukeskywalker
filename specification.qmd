@@ -80,6 +80,9 @@ tools/compressor.qmd
 tools/transposer.qmd
 tools/ukulele-chords.qmd   # chord chart, drawn by assets/chord-chart.js
 tools/guitar-chords.qmd
+stats/stats.qmd           # Site Statistics, linked from About; written by hand, includes stats/_search.md
+stats/_search.md          # its Google Search charts and tables; built by _scripts/build_stats.py
+stats/<date>/             # Search Console exports and screenshots, one folder per download
 songs/_metadata.yml       # settings every song page shares: filter, CSS, scripts
 _filters/song.lua         # turns the {.song} block and front matter into the page
 _filters/song-render.lua  # {.song} block -> HTML, shared by song.lua and songbook.lua
@@ -98,6 +101,7 @@ _scripts/import_sheet.py  # sheet -> data/songs.csv
 _scripts/import_docs.py   # Google Docs -> songs/<slug>.qmd
 _scripts/make_pdfs.sh     # prints each song sheet to PDF after rendering
 _scripts/import_sanctuary_youtube.py  # Sanctuary Boston channel -> data/sanctuary-youtube.csv and its page
+_scripts/build_stats.py   # a Search Console export folder -> stats/_search.md
 data/songs.csv            # snapshot of the sheet, committed
 data/raw/                 # raw Doc exports, not committed
 data/import-report.md     # what the import could not read cleanly
@@ -106,6 +110,7 @@ data/sanctuary-youtube.csv        # one row per channel video: kind, song, artis
 data/sanctuary-youtube-fixes.csv  # hand corrections to what the script reads from titles
 assets/video-table.js     # sorting and filtering for the YouTube page's tables
 assets/video-player.js    # the YouTube page's player: plays a queue of videos in the corner
+assets/search-chart.js    # Site Statistics charts: times shown and clicks each day, with marked days
 .github/workflows/publish.yml
 ```
 

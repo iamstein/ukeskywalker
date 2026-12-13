@@ -1,0 +1,16 @@
+---
+title: "Site Statistics"
+toc: true
+toc-depth: 2
+format:
+  html:
+    include-after-body:
+      - text: |
+          <script src="../assets/search-chart.js"></script>
+---
+
+![The badge Google sent on Dec 11, 2026: 40 clicks from Google Search in 28 days](2026-12-13/2026-12-11-GoogleBadge.png){.stats-badge}
+
+<!-- Background text goes here. -->
+
+{{< include _search.md >}}
