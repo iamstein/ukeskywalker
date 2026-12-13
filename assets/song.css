@@ -128,21 +128,8 @@
 .song-chord-strip { display: flex; flex-wrap: wrap; gap: 0.25rem 0.75rem; margin: 0 0 1.25rem; }
 .song-chord-strip[hidden], .song-chord-strip:has(+ .song.no-chords) { display: none; }
 
-/* Each chord at the top is a button that plays it (assets/chord-sound.js). */
-.chord-play {
-  padding: 0;
-  border: 0;
-  border-radius: 0.4rem;
-  background: none;
-  color: inherit;
-  cursor: pointer;
-  touch-action: manipulation;
-}
-.chord-play svg { display: block; }
-.chord-play:hover { background: var(--bs-tertiary-bg); }
-.chord-play:focus-visible { outline: 2px solid var(--bs-primary); outline-offset: 1px; }
-.chord-play.is-playing { animation: chord-flash 0.5s ease-out; }
-@keyframes chord-flash { from { background: rgba(var(--bs-primary-rgb), 0.18); } to { background: transparent; } }
+/* The line under the toolbar saying how to hear the chords. The chord
+   buttons themselves are styled in styles.css. */
 .chord-play-hint { margin: -0.5rem 0 0.75rem; font-size: 0.85rem; color: var(--bs-secondary-color); }
 .chord-play-hint:has(+ .song-chord-strip + .song.no-chords) { display: none; }
 .chord-play-hint[hidden] { display: none; }
