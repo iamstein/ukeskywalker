@@ -8,7 +8,8 @@ Each video is sorted into one of three kinds from its title and length:
   song     one song from a worship gathering, a carol sing or a music video
   service  a full worship gathering, start to finish
   other    reflections, readings, chalice lightings, welcomes, announcements
-The song name, artist and gathering date are pulled from the title. Where the
+The song name, artist and gathering date are pulled from the title; for the
+other kind, the artist column holds the speaker instead. Where the
 title is wrong or the guess is, put a row in data/sanctuary-youtube-fixes.csv:
 any column left blank there keeps the guessed value.
 
@@ -190,6 +191,34 @@ def split_artist(name):
     return name, ""
 
 
+# A person's name: "Matt Meyer", "Rev. Heather Concannon & Rev. Allison Palm", "LJ Williams".
+_NAME = r"(?:Rev\.?\s+)?[A-Z][\w'’-]*(?:\s+[A-Z][\w'’-]*){0,3}"
+PERSON = re.compile(rf"{_NAME}(?:\s*&\s*{_NAME})?")
+NOT_NAMES = re.compile(r"\b(reflection|worship|sanctuary|boston)\b", re.I)
+
+
+def split_speaker(text):
+    """'Unearthing Shame with K Milano' -> ('Unearthing Shame', 'K Milano'). The
+    speaker is found as "Rev. Name - topic", "topic with/by Name" or
+    "topic - Name" / "topic, Name"; a bare one-word name only after with or by."""
+    def ok(name, one_word=False):
+        return (PERSON.fullmatch(name) and not NOT_NAMES.search(name)
+                and (one_word or " " in name.strip()))
+    def tidy(t):
+        t = t.strip(" -–,:")
+        return t[1:-1].strip() if re.fullmatch(r"[\"“][^\"“”]*[\"”]", t) else t
+    m = re.match(r"(Rev\.?\s+[A-Z][\w'’-]*(?:\s+[A-Z][\w'’-]*){0,3})\s+[-–]\s+(.+)$", text)
+    if m:
+        return tidy(m.group(2)), m.group(1)
+    m = re.match(r"(.+)\s+(?:with|by)\s+(.+)$", text)
+    if m and ok(m.group(2), one_word=True):
+        return tidy(m.group(1)), m.group(2)
+    m = re.match(r"(.+)\s*(?:\s[-–]|,)\s+(.+)$", text)
+    if m and ok(m.group(2)):
+        return tidy(m.group(1)), m.group(2)
+    return text, ""
+
+
 def read_title(title, seconds):
     """Guess kind, song, artist and gathering date from a video title."""
     text = " ".join(title.split())
@@ -216,7 +245,9 @@ def read_title(title, seconds):
     text = text.replace("_", " / ").strip(" -–:")
     if not is_song and (OTHER_WORDS.search(text) or SPEAKER.search(text)
                         or seconds >= TALK_SECONDS or not text):
-        return "other", text or title, "", date
+        talk, speaker = split_speaker(text or title)
+        speaker = re.sub(r"\bRev\.?\s+", "Rev. ", speaker)
+        return "other", talk, speaker, date
     song, artist = split_artist(text.strip('"'))
     return "song", song, artist, date
 
@@ -381,6 +412,7 @@ def build_page(rows, as_of):
             play_cell(r),
             date_cell(r),
             cell(watch(r["id"], r["song"]), r["song"].lower()),
+            cell(esc(r["artist"]), r["artist"].lower()),
             cell(length(r["seconds"]), r["seconds"]),
             views(r),
         ])
@@ -392,6 +424,7 @@ toc: true
 toc-depth: 2
 format:
   html:
+    page-layout: full
     include-after-body:
       - text: |
           <script src="../assets/video-table.js"></script>
@@ -440,10 +473,10 @@ screen is on.
 
 ## Reflections and other videos
 
-{controls("other-videos", "Filter by title or date", "these")}
+{controls("other-videos", "Filter by title, speaker or date", "these")}
 
 ```{{=html}}
-{table("other-videos", [("", "none"), ("Date", "text"), ("Video", "text"), ("Length", "number"),
+{table("other-videos", [("", "none"), ("Date", "text"), ("Video", "text"), ("Speaker", "text"), ("Length", "number"),
                   ("Views", "number")], other_rows)}
 ```
 """

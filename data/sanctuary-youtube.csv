@@ -1,8 +1,8 @@
 id,kind,song,artist,service_date,views,seconds,published,title
 tedAO2_qFCs,song,We Shall Be Known By the Company We Keep,,,18,71,2026-12-07,We Shall Be Known By the Company We Keep #sanctuaryboston
 wU_2cWmK7UI,song,Turn Turn Turn,,2026-07-15,12,228,2026-12-04,7-15-26 Turn Turn Turn - Sanctuary Boston Worship
-uSqRBdDTtag,other,"Once Was Lost, Now, Found with LJ Williams",,2026-08-05,3,708,2026-12-04,"8-5-26  Once Was Lost, Now, Found with LJ Williams - Sanctuary Boston Worship"
-tnAFdcT3bZ0,other,12 Minutes to the Top Lessons from the Chairlift with Dax Mattson,,2026-07-29,14,634,2026-12-04,7-29-26 12 Minutes to the Top Lessons from the Chairlift with Dax Mattson - Sanctuary Boston Worship
+uSqRBdDTtag,other,"Once Was Lost, Now, Found",LJ Williams,2026-08-05,3,708,2026-12-04,"8-5-26  Once Was Lost, Now, Found with LJ Williams - Sanctuary Boston Worship"
+tnAFdcT3bZ0,other,12 Minutes to the Top Lessons from the Chairlift,Dax Mattson,2026-07-29,14,634,2026-12-04,7-29-26 12 Minutes to the Top Lessons from the Chairlift with Dax Mattson - Sanctuary Boston Worship
 sKE29kHpy-8,song,Come and Go with Me to the Land,,2026-08-05,14,286,2026-12-04,8-5-26 Come and Go with Me to the Land - Sanctuary Boston Worship
 qlX6ZbIGpYc,song,Loosen Loosen,,2026-07-29,7,190,2026-12-04,7-29-26 Loosen Loosen - Sanctuary Boston Worship
 qCXMNYZnILQ,service,Don't put ICE on your Orchids,,2026-08-19,14,3528,2026-12-04,8-19-26 Don't put ICE on your Orchids - Sanctuary Boston Full Service
@@ -11,7 +11,7 @@ mhMV8Dr91yc,song,The 59th Street Bridge Song,,2026-07-29,1,150,2026-12-04,7-29-2
 lc8ATOpWGHY,service,,,2026-07-15,4,3859,2026-12-04,7-15-26 Sanctuary Boston Worship - Full Service
 kBniGy6iZ-Y,song,Oye Mi Gente,,2026-08-19,7,267,2026-12-04,8-19-26 Oye Mi Gente - Sanctuary Boston Worship
 ief3MB2FAmw,song,Find a Stillness,,2026-07-29,2,128,2026-12-04,7-29-26 Find a Stillness - Sanctuary Boston Worship
-i7VglyRofDA,other,"All I Really Need to Know, I Learned from Compost with Bek Zehr",,2026-07-15,5,732,2026-12-04,"7-15-26 All I Really Need to Know, I Learned from Compost with Bek Zehr - Sanctuary Boston Worship"
+i7VglyRofDA,other,"All I Really Need to Know, I Learned from Compost",Bek Zehr,2026-07-15,5,732,2026-12-04,"7-15-26 All I Really Need to Know, I Learned from Compost with Bek Zehr - Sanctuary Boston Worship"
 XmNLEzB4Xh4,song,Lead With Love,,2026-08-19,1,176,2026-12-04,8-19-26 Lead With Love - Sanctuary Boston Worship
 Na8IY0PGBr8,song,This Must Be the Place,,2026-08-05,4,212,2026-12-04,8-5-26 This Must Be the Place - Sanctuary Boston Worship
 McImVG-1tk0,song,Oh River,,2026-08-05,6,176,2026-12-04,8-5-26 Oh River - Sanctuary Boston Worship
@@ -24,7 +24,7 @@ ArvsDZCAHSU,song,We Shall Be Known,,2026-08-19,9,266,2026-12-04,8-19-26 We Shall
 ApY9b5E04OA,song,Spirit of Life (Fuente de Amor),,2026-08-19,7,332,2026-12-04,8-19-26 Spirit of Life (Fuente de Amor) - Sanctuary Boston Worship
 AdanmPPsqvA,song,Pink Pony Club,,2026-08-19,7,258,2026-12-04,8-19-26 Pink Pony Club - Sanctuary Boston Worship
 9OBx1HuskY0,song,Welcome Home,,2026-08-05,3,343,2026-12-04,8-5-26 Welcome Home - Sanctuary Boston Worship
-5L1a4N2w9vA,other,Don't put ICE on your Orchids with Rev. Diego Barreto,,2026-08-19,12,1126,2026-12-04,8-19-26 Don't put ICE on your Orchids with Rev. Diego Barreto - Sanctuary Boston Worship
+5L1a4N2w9vA,other,Don't put ICE on your Orchids,Rev. Diego Barreto,2026-08-19,12,1126,2026-12-04,8-19-26 Don't put ICE on your Orchids with Rev. Diego Barreto - Sanctuary Boston Worship
 1Jx49YakJ4s,song,Beautiful Dawn,,2026-08-05,1,227,2026-12-04,8-5-26 Beautiful Dawn - Sanctuary Boston Worship
 0ZMjha_H2BI,song,How Can I Keep from Singing,,2026-07-15,1,353,2026-12-04,7-15-26 How Can I Keep from Singing - Sanctuary Boston Worship
 -Q5-h61Stnc,song,Take it Easy,,2026-07-29,30,244,2026-12-04,7-29-26 Take it Easy - Sanctuary Boston Worship
@@ -34,7 +34,7 @@ txiGvdlCLao,service,Wicked: A Musical Worship Gathering,,2026-05-20,13,3377,2026
 tcBXbGNBj2g,song,Let it Be Me,,2026-06-17,11,220,2026-09-09,6 17 26 Let it Be Me - Sanctuary Boston Worship
 tXgcQpzkC6w,song,Reading Rainbow,,2026-06-17,7,158,2026-09-09,6 17 26 Reading Rainbow - Sanctuary Boston Worship
 tMOQH6HI4xU,song,Closer to Fine,,2026-06-03,10,250,2026-09-09,6 3 26 Closer to Fine  - Sanctuary Boston Worship
-si6W22PhsrY,other,"""Wicked: A Musical Worship Gathering” with Rev. Heather Concannon",,2026-05-20,6,885,2026-09-09,"5 20 26 ""Wicked: A Musical Worship Gathering” with Rev. Heather Concannon - Sanctuary Boston Worship"
+si6W22PhsrY,other,Wicked: A Musical Worship Gathering,Rev. Heather Concannon,2026-05-20,6,885,2026-09-09,"5 20 26 ""Wicked: A Musical Worship Gathering” with Rev. Heather Concannon - Sanctuary Boston Worship"
 qXMHquBlreU,service,Shedding Shame: Embodying Freedom,,2026-07-01,38,3906,2026-09-09,"7 1 26 ""Shedding Shame: Embodying Freedom"" - Sanctuary Boston Worship - Full Service"
 p_X4G01qajA,song,Re Wild My Soul,,2026-04-29,20,284,2026-09-09,4 29 26 Re Wild My Soul  - Sanctuary Boston Worship
 oaz5uCa9WOk,song,Rop Tú Mo Ḃaile - Be Thou My Vision,,2026-04-29,7,145,2026-09-09,4 29 26 Rop Tú Mo Ḃaile - Be Thou My Vision  - Sanctuary Boston Worship
@@ -42,12 +42,12 @@ nJxDaWK9xOM,service,A Life Learned by Reading,,2026-06-17,38,3035,2026-09-09,"6 
 bO32SFgdY0U,song,I am Home in the Holy,,2026-06-03,9,139,2026-09-09,6 3 26 I am Home in the Holy  - Sanctuary Boston Worship
 ar1PiokALsg,song,Blackbird,,2026-07-01,14,137,2026-09-09,7 1 26 Blackbird - Sanctuary Boston Worship
 ZHeplCN2VTE,service,True Legends & Real Myths,,2026-04-29,11,4109,2026-09-09,4 29 26 True Legends & Real Myths - Sanctuary Boston Worship - Full Service
-W_PuGsvIBfc,other,"""Shedding Shame: Embodying Freedom"" with Rev. Susan Chorley",,2026-07-01,24,1344,2026-09-09,"7 1 26 ""Shedding Shame: Embodying Freedom"" with Rev. Susan Chorley - Sanctuary Boston Worship"
+W_PuGsvIBfc,other,Shedding Shame: Embodying Freedom,Rev. Susan Chorley,2026-07-01,24,1344,2026-09-09,"7 1 26 ""Shedding Shame: Embodying Freedom"" with Rev. Susan Chorley - Sanctuary Boston Worship"
 W8LNsVdkDuU,song,Shame Song,,2026-07-01,17,304,2026-09-09,7 1 26 Shame Song - Sanctuary Boston Worship
 T5bAez96YDQ,song,Loosen Loosen - There's a River,,2026-07-01,15,216,2026-09-09,7 1 26 Loosen Loosen - There's a River - Sanctuary Boston Worship
 SnIEP63AHOM,song,Tending the Spark,,2026-06-17,22,189,2026-09-09,6 17 26 Tending the Spark  - Sanctuary Boston Worship
 SWdzvR11i_w,song,Woyaya,,2026-06-03,6,172,2026-09-09,6 3 26 Woyaya  - Sanctuary Boston Worship
-SRwzpt13SEY,other,True Legends & Real Myths with Matt Meyer,,2026-04-29,12,793,2026-09-09,4 29 26 True Legends & Real Myths with Matt Meyer  - Sanctuary Boston Worship
+SRwzpt13SEY,other,True Legends & Real Myths,Matt Meyer,2026-04-29,12,793,2026-09-09,4 29 26 True Legends & Real Myths with Matt Meyer  - Sanctuary Boston Worship
 RgkrvP98Y4w,song,Let the Life I Lead,,2026-05-20,11,336,2026-09-09,5 20 26 Let the Life I Lead - Sanctuary Boston Worship
 QvVig7ZOIAw,song,Sing,,2026-06-17,6,181,2026-09-09,6 17 26 Sing - Sanctuary Boston Worship
 PoJJnT696o0,service,Unintentional Becoming,,2026-06-03,24,4193,2026-09-09,"6 3 26 ""Unintentional Becoming""  - Sanctuary Boston Worship - Full Service"
@@ -57,19 +57,19 @@ H-uE20-ELG0,song,Take Me Home Country Roads,,2026-07-01,11,196,2026-09-09,7 1 26
 E1MhR__r9Hs,song,Never One Thing,,2026-05-20,11,282,2026-09-09,5 20 26 Never One Thing - Sanctuary Boston Worship
 7PYnrRtq234,song,Tears are Beautiful,,2026-07-01,47,205,2026-09-09,7 1 26 Tears are Beautiful - Sanctuary Boston Worship
 4fzJPdNBrzY,song,You Learn,,2026-06-03,21,223,2026-09-09,6 3 26 You Learn - Sanctuary Boston Worship
-4blqkSWGQKk,other,"""A Life Learned by Reading” with Lucy Humphrey",,2026-06-17,7,600,2026-09-09,"6 17 26 ""A Life Learned by Reading” with Lucy Humphrey  - Sanctuary Boston Worship"
+4blqkSWGQKk,other,A Life Learned by Reading,Lucy Humphrey,2026-06-17,7,600,2026-09-09,"6 17 26 ""A Life Learned by Reading” with Lucy Humphrey  - Sanctuary Boston Worship"
 0Pk8OrGvU_Y,song,With My Own Two Hands,,2026-06-17,28,244,2026-09-09,6 17 26 With My Own Two Hands - Sanctuary Boston Worship
-03y9eKz-Wzo,other,"""Unintentional Becoming"" with Li Kynvi",,2026-06-03,8,925,2026-09-09,"6 3 26 ""Unintentional Becoming"" with Li Kynvi - Sanctuary Boston Worship"
+03y9eKz-Wzo,other,Unintentional Becoming,Li Kynvi,2026-06-03,8,925,2026-09-09,"6 3 26 ""Unintentional Becoming"" with Li Kynvi - Sanctuary Boston Worship"
 Yhzc2QlWeWc,service,,,2026-05-06,38,4417,2026-05-22,5 6 26 - Sanctuary Boston Worship - Full Service
 VBnwHVW4aJg,song,Another World - All Shall Be Well,,2026-05-06,40,389,2026-05-22,5 6 26 Another World - All Shall Be Well - Sanctuary Boston Worship
-TdbTLoQ3xxM,other,Rev. Annie Gonzalez - Where Do We Draw The Line,,2026-05-06,16,932,2026-05-22,5 6 26 Rev. Annie Gonzalez - Where Do We Draw The Line  - Sanctuary Boston Worship
+TdbTLoQ3xxM,other,Where Do We Draw The Line,Rev. Annie Gonzalez,2026-05-06,16,932,2026-05-22,5 6 26 Rev. Annie Gonzalez - Where Do We Draw The Line  - Sanctuary Boston Worship
 Jb4aqEQ1eSs,song,Buck Up,,2026-05-06,18,250,2026-05-22,5 6 26 Buck Up - Sanctuary Boston Worship
 Ck_xMtGYSWY,song,Love Will Guide Us / Peace Like a River,,2026-05-06,93,523,2026-05-22,5 6 26 Love Will Guide Us / Peace Like a River - Sanctuary Boston Worship
 CDlqVmeMddg,other,One Foot / Lead with Love,,2026-05-06,32,192,2026-05-22,5 6 26 One Foot / Lead with Love - Sanctuary Boston Worship
 85Ogd3vcqFk,song,There are More Waters Rising,,2026-05-06,40,309,2026-05-22,5 6 26 There are More Waters Rising  - Sanctuary Boston Worship
 oFNKycG18Es,song,Closer To Fine,,2026-04-15,31,270,2026-05-16,4 15 26 Closer To Fine - Sanctuary Boston Worship
 G6oAXWkiPo4,song,What Was I Made For,,2026-04-15,12,232,2026-05-16,4 15 26 What Was I Made For  - Sanctuary Boston Worship
-FB2C_H93Peg,other,Rediscovering Wonder with John Newhall,,2026-04-15,7,780,2026-05-16,4 15 26 Rediscovering Wonder with John Newhall  - Sanctuary Boston Worship
+FB2C_H93Peg,other,Rediscovering Wonder,John Newhall,2026-04-15,7,780,2026-05-16,4 15 26 Rediscovering Wonder with John Newhall  - Sanctuary Boston Worship
 9XE5Bmjpi0U,service,Rediscovering Wonder,,2026-04-15,11,3001,2026-05-16,4 15 26 Rediscovering Wonder - Sanctuary Boston Worship - Full Service
 xlZhc5jdND0,song,Come Come Whoever You Are,,2026-04-01,36,148,2026-04-14,4 1 26 Come Come Whoever You Are - Sanctuary Boston Worship
 iqR2ryvGCHI,song,Revolution Lover,,2026-04-01,26,168,2026-04-14,4 1 26 Revolution Lover - Sanctuary Boston Worship
@@ -78,29 +78,29 @@ c_KpF6gbAMY,song,Gospel Truth,,2026-04-01,15,201,2026-04-14,4 1 26 Gospel Truth 
 XbZEjNk96Hs,song,All Are Welcome,,2026-04-01,29,147,2026-04-14,4 1 26 All Are Welcome  - Sanctuary Boston Worship
 NBxAHsF8JYo,song,Be Who You Are (True Things),,2026-04-01,99,16,2026-04-14,4 1 26 Be Who You Are (True Things) - Sanctuary Boston
 6UMkW4ZGBXQ,song,True Things,,2026-04-01,44,264,2026-04-14,4 1 26 True Things - Sanctuary Boston Worship
-qEroYx7U7qY,other,Trans Day of Visibility with Lindsay,,2026-04-01,26,710,2026-04-13,4 1 26 Trans Day of Visibility with Lindsay - Sanctuary Boston Worship
+qEroYx7U7qY,other,Trans Day of Visibility,Lindsay,2026-04-01,26,710,2026-04-13,4 1 26 Trans Day of Visibility with Lindsay - Sanctuary Boston Worship
 niFGPHjkiVk,service,Trans Day of Visibility,,2026-04-01,18,3966,2026-04-13,4 1 26 Trans Day of Visibility -- Sanctuary Boston Worship - Full Service
 ky5FdrJyAE8,song,Energy,Alex Fam,2026-03-18,7,185,2026-03-26,3 18 26 Energy by Alex Fam - Sanctuary Boston Worship
 cFgcLJNunLM,song,Who we Love,,2026-03-18,16,196,2026-03-26,3 18 26 Who we Love - Sanctuary Boston Worship
 NFN6Z5FomRk,song,She Keeps Me Warm / Meditation on Breathing,,2026-03-18,10,287,2026-03-26,3 18 26 She Keeps Me Warm / Meditation on Breathing - Sanctuary Boston Worship
 GVjPAIZaW20,song,Set a Fire,,2026-03-18,52,357,2026-03-26,3 18 26 Set a Fire - Sanctuary Boston Worship
 gyCFmazlYRU,service,,,2026-03-18,48,3834,2026-03-21,3 18 26 - Sanctuary Boston Worship - Full Service
-GedGxdamuWY,other,Reflection - Lessons from the Divine Erotic - Rev. Martha Durkee-Neuman,,2026-03-18,39,686,2026-03-21,3 18 26 Reflection - Lessons from the Divine Erotic - Rev. Martha Durkee-Neuman
+GedGxdamuWY,other,Reflection - Lessons from the Divine Erotic,Rev. Martha Durkee-Neuman,2026-03-18,39,686,2026-03-21,3 18 26 Reflection - Lessons from the Divine Erotic - Rev. Martha Durkee-Neuman
 T2UBiNKJZCo,song,Tending the Spark,,2026-03-04,36,182,2026-03-17,3 4 26 Tending the Spark - Sanctuary Boston Worship
 Ny_DRW57kqM,song,May I Greet My Body As A Friend,,2026-03-04,25,275,2026-03-17,3 4 26 May I Greet My Body As A Friend - Sanctuary Boston Worship
 AcT3KaAWVAQ,song,Crowded Table,,2026-03-04,45,233,2026-03-17,3 4 26 Crowded Table  - Sanctuary Boston Worship
 2akLKg3s2f0,song,Build the World,,2026-03-04,34,357,2026-03-17,3 4 26 Build the World - Sanctuary Boston Worship
 -w7mLtAjtdo,song,Infinitely Whole,,2026-03-04,131,294,2026-03-17,3 4 26 Infinitely Whole - Sanctuary Boston Worship
 sjGFPfTshRs,service,Body Language - Food for Thought & Liberation,,2026-03-04,26,5089,2026-03-05,3 4 26 Body Language - Food for Thought & Liberation - Sanctuary Boston Full Worship
-XljJs9ZzACA,other,Body Language- Food for Thought & Liberation - Soren Austenfeld,,2026-03-04,49,1100,2026-03-05,3 5 26 Body Language- Food for Thought & Liberation - Soren Austenfeld - Sanctuary Boston Worship
+XljJs9ZzACA,other,Body Language- Food for Thought & Liberation,Soren Austenfeld,2026-03-04,49,1100,2026-03-05,3 5 26 Body Language- Food for Thought & Liberation - Soren Austenfeld - Sanctuary Boston Worship
 zx51Z8TXmRU,song,Hold On,,2026-02-18,43,304,2026-03-01,2 18 26 Hold On - Sanctuary Boston Worship
 lWtDg42Oeaw,song,Hold on,,2026-02-18,377,66,2026-03-01,2-18-26 Hold on - Sanctuary Boston
 dYJ9crlB0EA,service,"Ash Wednesday, in partnership with The Crossing",,2026-02-18,5,3717,2026-03-01,"2 18 26 Ash Wednesday, in partnership with The Crossing - Sanctuary Boston Worship - Full Service"
 ZQ_Fc_SOCQo,song,Gathered Here,,2026-02-18,26,170,2026-03-01,2 18 26 Gathered Here - Sanctuary Boston Worship
-XZE38OpPeUE,other,"Rev. Liz Steinhauser - Ash Wednesday, with The Crossing Boston",,2026-02-18,13,361,2026-03-01,"2 18 26 Rev. Liz Steinhauser - Ash Wednesday, with The Crossing Boston - Sanctuary Boston"
+XZE38OpPeUE,other,"Ash Wednesday, with The Crossing Boston",Rev. Liz Steinhauser,2026-02-18,13,361,2026-03-01,"2 18 26 Rev. Liz Steinhauser - Ash Wednesday, with The Crossing Boston - Sanctuary Boston"
 W6OG92yWCOc,song,No One Is Getting Left Behind,,2026-02-18,93,171,2026-03-01,2 18 26 No One Is Getting Left Behind - Sanctuary Boston Worship
 kIBKpZdqmgQ,service,"Body Language, Muscle Memory",,2026-01-21,31,4240,2026-01-24,"1 21 26 Body Language, Muscle Memory - Sanctuary Boston Worship - Full Service"
-fcvRmCrDWVc,other,Reflection - Muscle Memory with Rev Bran Lennox,,2026-01-21,16,791,2026-01-24,1 21 26 Reflection - Muscle Memory with Rev Bran Lennox - Sanctuary Boston Worship
+fcvRmCrDWVc,other,Reflection - Muscle Memory,Rev. Bran Lennox,2026-01-21,16,791,2026-01-24,1 21 26 Reflection - Muscle Memory with Rev Bran Lennox - Sanctuary Boston Worship
 MNwaWgAYj4s,song,The River,Coco Love Alcorn,2026-01-21,93,288,2026-01-24,1 21 26 The River By Coco Love Alcorn - Sanctuary Boston Worship
 LqpLd54orkQ,song,Exactly,Amy Steinberg,2026-01-21,53,280,2026-01-24,1 21 26 Exactly by Amy Steinberg - Sanctuary Boston Worship
 FspLl26u2zw,song,When the Spirit Says Do,,2026-01-21,76,275,2026-01-24,1 21 26 When the Spirit Says Do  - Sanctuary Boston Worship
@@ -111,18 +111,18 @@ RZ5DjSNLM-I,song,Shame Song,Alexandra Blakely,2026-01-07,201,453,2026-01-09,1 7 
 KmBE4Gkx5j8,song,Heavy,Birdtalker,2026-01-07,39,294,2026-01-09,1 7 26 Heavy By Birdtalker - Sanctuary Boston Worship
 D0xXFWeHwPw,song,This Joy,Shirley Caesar,2026-01-07,173,220,2026-01-09,1 7 26 This Joy By Shirley Caesar - Sanctuary Boston Worship
 CYYYqF8sOSc,service,Doorway to the New Year,,2026-01-07,20,5298,2026-01-09,1 7 26 Doorway to the New Year - Sanctuary Boston Worship - Full Service
-4l_mXbZNV88,other,Doorway to the New Year - Rev. Heather Concannon & Rev. Allison Palm,,2026-01-07,13,1193,2026-01-09,1 7 26 Sanctuary Boston - Doorway to the New Year - Rev. Heather Concannon & Rev. Allison Palm
+4l_mXbZNV88,other,Doorway to the New Year,Rev. Heather Concannon & Rev. Allison Palm,2026-01-07,13,1193,2026-01-09,1 7 26 Sanctuary Boston - Doorway to the New Year - Rev. Heather Concannon & Rev. Allison Palm
 xt1xgrDJSKc,service,,,2025-04-30,10,4640,2025-12-27,4 30 25 - Sanctuary Boston Worship - Full Service
-x_y6nMNLPeM,other,"Reflection - Losing the Map, Finding the Compass by Li Kynvi",,2025-04-30,19,1370,2025-12-27,"4 30 25 Reflection - Losing the Map, Finding the Compass by Li Kynvi  - Sanctuary Boston Worship"
+x_y6nMNLPeM,other,"Reflection - Losing the Map, Finding the Compass",Li Kynvi,2025-04-30,19,1370,2025-12-27,"4 30 25 Reflection - Losing the Map, Finding the Compass by Li Kynvi  - Sanctuary Boston Worship"
 uquHLxmMOVY,song,Blessed Motion,Annie Zylstra,2025-04-30,51,242,2025-12-27,4 30 25 Blessed Motion by Annie Zylstra  - Sanctuary Boston Worship
 tknfObIjXYI,service,,,2025-01-29,4,3517,2025-12-27,1 29 25 - Sanctuary Boston Worship - Full Service
 t60lbB2Bw10,song,Woyaya,,2025-04-30,13,200,2025-12-27,4 30 25 Woyaya  - Sanctuary Boston Worship
 sjOpr3oI1J0,song,Comfort Me,,2025-01-29,7,225,2025-12-27,1 29 25 Comfort Me - Sanctuary Boston Worship
-rjkh2QlGFoc,other,Reflection - Spiritual Lessons from Government Repression with Rev. Mwibutsa Ndagijimana,,2025-07-02,1,1553,2025-12-27,7 2 25 Reflection - Spiritual Lessons from Government Repression with Rev. Mwibutsa Ndagijimana
+rjkh2QlGFoc,other,Reflection - Spiritual Lessons from Government Repression,Rev. Mwibutsa Ndagijimana,2025-07-02,1,1553,2025-12-27,7 2 25 Reflection - Spiritual Lessons from Government Repression with Rev. Mwibutsa Ndagijimana
 rKUnNYtU-p0,song,I'll Cover You,Jonathan Larson from Rent,2025-06-18,24,163,2025-12-27,6 18 25 I'll Cover You By Jonathan Larson from Rent - Sanctuary Boston Worship
 qwujllFUdaU,song,Landslide,Stevie Nicks,2025-04-30,19,199,2025-12-27,4 30 25 Landslide by Stevie Nicks  - Sanctuary Boston Worship
-p056sMKeM5w,other,Reflection In Praise of the Small with Ali Jablonski,,2025-06-18,16,1090,2025-12-27,6 18 25 Reflection   In Praise of the Small with Ali Jablonski  - Sanctuary Boston Worship
-k0lwoPx8yTU,other,Reflection - What I’m Working On with Rianna Johnson Levy,,2025-06-04,35,560,2025-12-27,6 4 25 Reflection - What I’m Working On with Rianna Johnson Levy  - Sanctuary Boston Worship
+p056sMKeM5w,other,Reflection In Praise of the Small,Ali Jablonski,2025-06-18,16,1090,2025-12-27,6 18 25 Reflection   In Praise of the Small with Ali Jablonski  - Sanctuary Boston Worship
+k0lwoPx8yTU,other,Reflection - What I’m Working On,Rianna Johnson Levy,2025-06-04,35,560,2025-12-27,6 4 25 Reflection - What I’m Working On with Rianna Johnson Levy  - Sanctuary Boston Worship
 crTbLNNSU90,service,Spiritual Lessons from Government Repression,,2025-07-02,11,4549,2025-12-27,7 2  25  Spiritual Lessons from Government Repression - Sanctuary Boston Worship - Full Service
 by0dIWjwB8M,song,Swimming to the Other Side,Pat Humphries,2025-01-29,47,180,2025-12-27,1 29 25 Swimming to the Other Side By Pat Humphries - Sanctuary Boston Worship
 ZP-J4rYz0cY,song,For All that is our Life,,2025-01-01,24,140,2025-12-27,1 1 25 For All that is our Life - Sanctuary Boston Worship
@@ -134,20 +134,20 @@ VMM0QzLhQe4,song,Somewhere Over the Rainbow / What a Wonderful World,,2025-06-18
 RWxI7ll5d8c,song,I Know This Rose Will Open,,2025-01-01,14,114,2025-12-27,1 1 25 I Know This Rose Will Open - Sanctuary Boston Worship
 QD36rnSjncU,song,Look Up,Joy Oladokun,2025-01-29,38,240,2025-12-27,1 29 25 Look Up by Joy Oladokun - Sanctuary Boston Worship
 OHKxLs1QGj8,song,How Can I Keep From Singing,,2025-07-02,69,263,2025-12-27,7 2 25 How Can I Keep From Singing - Sanctuary Boston Worship
-Lfpe6wsjSGM,other,Reflection - Glimmers & Possibilities with Poppy Rees,,2025-01-29,3,782,2025-12-27,1 29 25 Reflection  - Glimmers & Possibilities with Poppy Rees - Sanctuary Boston Worship
+Lfpe6wsjSGM,other,Reflection - Glimmers & Possibilities,Poppy Rees,2025-01-29,3,782,2025-12-27,1 29 25 Reflection  - Glimmers & Possibilities with Poppy Rees - Sanctuary Boston Worship
 DtcxkheGWQ0,song,Blood Brothers,Ingrid Michaelson,2025-07-02,37,216,2025-12-27,7 2 25 Blood Brothers by Ingrid Michaelson - Sanctuary Boston Worship
 90peHsTegL4,song,This Joy,Shirley Caesar,2025-01-29,26,194,2025-12-27,1 29 25 This Joy By Shirley Caesar - Sanctuary Boston Worship
 zbqiCv6IVGY,song,Gospel Truth,Mouths of Babes,2025-12-03,9,223,2025-12-26,12 3 25 Gospel Truth By Mouths of Babes - Sanctuary Boston Worship
 p38jpNVxd7c,song,"Angels We Have Heard on High/Ding, Dong, Merrily on High",,2025-12-17,15,268,2025-12-26,"12 17 25 Angels We Have Heard on High/Ding, Dong, Merrily on High - Sanctuary Boston Carols & Light"
 ouFyMvj9Es4,song,Brave,Sara Bareilles and Jack Antonoff,2025-11-19,10,213,2025-12-26,11 19 25 Brave By Sara Bareilles and Jack Antonoff - Sanctuary Boston Worship
-j6PWenzBWvg,other,Reflection - True North with Matt Meyer,,2025-11-19,6,890,2025-12-26,11 19 25 Reflection - True North with Matt Meyer
+j6PWenzBWvg,other,Reflection - True North,Matt Meyer,2025-11-19,6,890,2025-12-26,11 19 25 Reflection - True North with Matt Meyer
 htvpbwbamhg,song,Light One Candle,,2025-12-17,16,269,2025-12-26,12 17 25 Light One Candle - Sanctuary Boston Annual Carols & Light
 hr97ZU-gFkw,song,Follow the Sun,Xavier Rudd,2025-11-19,8,333,2025-12-26,11 19 25 Follow the Sun - Music and lyrics by Xavier Rudd - Sanctuary Boston Worship
 fDfn8JeMoYI,song,Deck the Halls,,2025-12-17,10,95,2025-12-26,12 17 25 Deck the Halls - Sanctuary Boston Annual Carols & Light
 ee8KH0NtS2s,service,Annual Carols & Light,,2025-12-17,34,5113,2025-12-26,12 17 25 Sanctuary Boston Annual Carols & Light Full Service
 dPbLZNoHxdo,song,God Rest Ye Merry / We Three Kings,,2025-12-17,14,248,2025-12-26,12 17 25 God Rest Ye Merry  / We Three Kings - Sanctuary Boston Annual Carols & Light
 c72swo4Aplc,song,Don’t Be Afraid,The Paper Raincoat,2025-12-03,8,246,2025-12-26,12 3 25 Don’t Be Afraid by The Paper Raincoat - Sanctuary Boston Worship
-YVgp9SA4Vyc,other,Haunted Back Home with Jen Shattuck,,2025-12-03,4,574,2025-12-26,12 3 25 Haunted Back Home with Jen Shattuck - Sanctuary Boston Worship
+YVgp9SA4Vyc,other,Haunted Back Home,Jen Shattuck,2025-12-03,4,574,2025-12-26,12 3 25 Haunted Back Home with Jen Shattuck - Sanctuary Boston Worship
 Quhti1XsQ1I,song,Ghosts That We Knew,Mumford & Sons,2025-12-03,10,442,2025-12-26,12 3 25 Ghosts That We Knew by Mumford & Sons - Sanctuary Boston Worship
 PKTzyGOLgcA,song,O Holy Night,,2025-12-17,20,244,2025-12-26,12 17 25 O Holy Night  - Sanctuary Boston Annual Carols & Light
 HnpFkc9EmoA,song,Home,Drew Pearson and Greg Holden,2025-12-03,17,251,2025-12-26,12 3 25 Home by Drew Pearson and Greg Holden - Sanctuary Boston Worship
@@ -159,17 +159,17 @@ As8p1xY4dDY,song,Don't Carry It All,The Decemberists,2025-11-19,51,283,2025-12-2
 3isDEF01EQI,song,"Come Darkness, Come Light",,2025-12-17,14,292,2025-12-26,"12 17 25 Come Darkness, Come Light - Sanctuary Boston Annual Carols & Light"
 uSAak2xc4R8,song,True Things,JJ Heller,2025-11-05,10,272,2025-11-21,11 5 25 True Things by JJ Heller - Sanctuary Boston Worship
 SeTJHQIk-ak,song,You Are Enough,Sleeping at Last,2025-11-05,20,217,2025-11-21,11 5 25 You Are Enough by Sleeping at Last - Sanctuary Boston Worship
-66TagWca3mw,other,Unearthing Shame with K Milano,,2025-11-05,12,825,2025-11-21,11 5 25 Unearthing Shame with K Milano - Sanctuary Boston Worship
+66TagWca3mw,other,Unearthing Shame,K Milano,2025-11-05,12,825,2025-11-21,11 5 25 Unearthing Shame with K Milano - Sanctuary Boston Worship
 0tuNK6x4dsM,service,Unearthing Shame,,2025-11-05,36,3822,2025-11-21,1 5 25 Unearthing Shame - Sanctuary Boston Worship - Full Service
 -2CDG41LARg,song,That Wasn't Me,Brandi Carlile,2025-11-05,38,247,2025-11-21,11 5 25 That Wasn't Me by Brandi Carlile  - Sanctuary Boston Worship
 rmieWJ3YnVQ,song,Infinitely Whole,"Words by Bran Lennox, music by Alex Fam",2025-10-15,206,241,2025-10-28,10 15 25 - Infinitely Whole Words by Bran Lennox Music by Alex Fam - Sanctuary Boston Worship
-fs5357Avoe0,other,Reflection - Fools Gold with Katie Brown-Bright,,2025-10-15,5,1190,2025-10-28,1-15-25 Reflection - Fools Gold with Katie Brown-Bright - Sanctuary Boston Worship
+fs5357Avoe0,other,Reflection - Fools Gold,Katie Brown-Bright,2025-10-15,5,1190,2025-10-28,1-15-25 Reflection - Fools Gold with Katie Brown-Bright - Sanctuary Boston Worship
 PR45U0Qr3sg,service,Fools Gold - Buried Treasure: Unearthing Sacred Wisdom,,2025-10-15,33,4034,2025-10-28,10 15 25 - Fools Gold -  Buried Treasure: Unearthing Sacred Wisdom - Sanctuary Boston Full Service
 MlKGs6MJLj4,song,Can’t Buy Me Love,The Beatles,2025-10-15,47,140,2025-10-28,10 15 25 - Can’t Buy Me Love By The Beatles - Sanctuary Boston Worship
 IjVFSlRk3kE,song,If I Had a Million Dollars,Barenaked Ladies,2025-10-15,43,274,2025-10-28,10-15-25 - If I Had a Million Dollars by Barenaked Ladies - Sanctuary Boston Worship
 FoYvN2AFRmc,song,Forget Your Perfect Offering,Words adapted from Leonard Cohen,2025-10-15,135,205,2025-10-28,10 15 25 Forget Your Perfect Offering Words adapted from Leonard Cohen - Sanctuary Boston Worship
 4qH46K4o5BM,song,Money,Pink Floyd,2025-10-15,41,236,2025-10-28,10 15 25 - Money By Pink Floyd - Sanctuary Boston Worship
-myfrl5nj30o,other,"Wisdom in the Messiest Mess, Rev. Elizabeth Nguyen",,2025-10-01,29,798,2025-10-04,"10 1 25 Wisdom in the Messiest Mess, Rev. Elizabeth Nguyen - Sanctuary Boston Worship"
+myfrl5nj30o,other,Wisdom in the Messiest Mess,Rev. Elizabeth Nguyen,2025-10-01,29,798,2025-10-04,"10 1 25 Wisdom in the Messiest Mess, Rev. Elizabeth Nguyen - Sanctuary Boston Worship"
 hnyLhJL_ft4,song,Anthem,Leonard Cohen,2025-10-01,62,442,2025-10-04,10 1 25 Anthem by Leonard Cohen - Sanctuary Boston Worship
 XV8Ok5k4NlQ,song,Woke Up This Morning / Rise Up,,2025-10-01,20,348,2025-10-04,10 1 25 Woke Up This Morning / Rise Up -  Sanctuary Boston Worship
 A1WROLK0U1Q,song,Revolution Lover,Left at London,2025-10-01,37,181,2025-10-04,10 1 25 Revolution Lover by Left at London - Sanctuary Boston Worship
@@ -177,24 +177,24 @@ ztLD2baqLhM,song,Swing Low Sweet Chariot/I’m Gonna Sing/Oh When the Saints mas
 qDM1ORdybmo,song,Welcome to the Black Parade,My Chemical Romance,2025-09-17,26,320,2025-09-22,9 17 25 Welcome to the Black Parade by My Chemical Romance - Sanctuary Boston Worship
 JPjMlPAqtBE,service,What we talk about when we talk about death,,2025-09-17,47,4562,2025-09-22,"9 17 25 ""What we talk about when we talk about death"" - Sanctuary Boston Worship - Full Service"
 Dws-yaUIbCc,song,A Beautiful Noise,Brandi Carlile & Alicia Keys,2025-09-17,26,230,2025-09-22,9 17 25 A Beautiful Noise By Brandi Carlile & Alicia Keys - Sanctuary Boston Worship
-9EGyv986vcg,other,"Reflection - ""What we talk about when we talk about death"" with Callie Jennings",,2025-09-17,141,1346,2025-09-22,"9 17 25 Reflection - ""What we talk about when we talk about death"" with Callie Jennings"
+9EGyv986vcg,other,"Reflection - ""What we talk about when we talk about death""",Callie Jennings,2025-09-17,141,1346,2025-09-22,"9 17 25 Reflection - ""What we talk about when we talk about death"" with Callie Jennings"
 1UpRWmBzxMg,song,Last Will and Testament,Lucas Milliken,2025-09-17,22,225,2025-09-22,9 17 25 Last Will and Testament by Lucas Milliken - Sanctuary Boston Worship
-o84cYSfjji4,other,"""Lost & Found"" with Rev Susan Chorley",,2025-09-03,26,926,2025-09-16,"9 3 25 - ""Lost & Found"" with Rev Susan Chorley  - Sanctuary Boston Worship"
+o84cYSfjji4,other,Lost & Found,Rev. Susan Chorley,2025-09-03,26,926,2025-09-16,"9 3 25 - ""Lost & Found"" with Rev Susan Chorley  - Sanctuary Boston Worship"
 hSdRig8aDkc,song,Ambergris,Lucas Milliken,2025-09-03,44,303,2025-09-16,9 3 25 Ambergris by Lucas Milliken - Sanctuary Boston Worship
 cDP4dvxzZr4,service,Lost & Found,,2025-09-03,16,4123,2025-09-16,"9-3- 25 - ""Lost & Found"" - Sanctuary Boston Worship - Full Service"
 VQ9M3oU44vE,song,Crowded Table,The Highwomen,2025-09-03,29,223,2025-09-16,9-3-25 Crowded Table by The Highwomen  - Sanctuary Boston Worship
 -b0DMVOuIsk,song,This Time Tomorrow,Brandi Carlile,2025-09-03,36,223,2025-09-16,9 3 25 This Time Tomorrow by Brandi Carlile - Sanctuary Boston Worship
 cbvQxzpvCHQ,song,"Loosen, Loosen - I Know This Rose Will Open",,2025-07-30,76,338,2025-08-23,"7 30 25 Loosen, Loosen - I Know This Rose Will Open - Sanctuary Boston Worship"
-YkvkkczO1sY,other,"""Unfrozen Moments"" with Rev. Bran Lennox",,2025-07-30,12,709,2025-08-23,"7 30 25 ""Unfrozen Moments"" with Rev. Bran Lennox - Sanctuary Boston Worship"
+YkvkkczO1sY,other,Unfrozen Moments,Rev. Bran Lennox,2025-07-30,12,709,2025-08-23,"7 30 25 ""Unfrozen Moments"" with Rev. Bran Lennox - Sanctuary Boston Worship"
 VYn-IEExivA,service,Six Inches of Topsoil and Rain,,2025-08-20,26,4020,2025-08-23,"8 20 258 ""Six Inches of Topsoil and Rain"" - Sanctuary Boston Worship - Full Service"
 Lw2zAcogCG4,service,Unfrozen Moments,,2025-07-30,18,3351,2025-08-23,7 30 25 Unfrozen Moments - Sanctuary Boston Worship  - Full Service
-InitlgSvWu8,other,"""Six Inches of Topsoil and Rain"" with Ian Evans",,2025-08-20,15,1002,2025-08-23,"8 20 25 ""Six Inches of Topsoil and Rain"" with Ian Evans - Sanctuary Boston Worship"
+InitlgSvWu8,other,Six Inches of Topsoil and Rain,Ian Evans,2025-08-20,15,1002,2025-08-23,"8 20 25 ""Six Inches of Topsoil and Rain"" with Ian Evans - Sanctuary Boston Worship"
 4PrwiFDqBK8,song,To My Old Brown Earth,,2025-08-20,26,295,2025-08-23,8 20 25 To My Old Brown Earth  - Sanctuary Boston Worship
 3sBAGdTg8Vw,song,The Life That’s In You,,2025-08-20,40,214,2025-08-23,8 20 25 The Life That’s In You - Sanctuary Boston Worship
 3PMjbPPMNT0,song,Put Your Feet Up Mama,Emily Mckown,2025-07-30,19,186,2025-08-23,7 30 25 Put Your Feet Up Mama By Emily Mckown - Sanctuary Boston Worship
 1yC9M1s8WyE,song,Love Will Guide Us,,2025-07-30,51,180,2025-08-23,7 30 25 Love Will Guide Us - Sanctuary Boston Worship
 1bUpPkBK62k,song,A House I Know,Taiward Wider,2025-07-30,13,231,2025-08-23,7 30 25 A House I Know by Taiward Wider  - Sanctuary Boston Worship
-yS063KTXpI4,other,"""Ask Me About Family Values"" with Liz James",,2025-08-06,21,732,2025-08-21,"8-6-25 ""Ask Me About Family Values"" with Liz James - Sanctuary Boston Worship"
+yS063KTXpI4,other,Ask Me About Family Values,Liz James,2025-08-06,21,732,2025-08-21,"8-6-25 ""Ask Me About Family Values"" with Liz James - Sanctuary Boston Worship"
 PTXpYe8cvvo,song,"Come, Come, Whoever You Are",,2025-08-16,33,185,2025-08-21,"8-16-25 Come, Come, Whoever You Are  - Sanctuary Boston Worship"
 8dPPEDnRaFs,song,Lovin is Easy,,2025-08-06,10,158,2025-08-21,8 6 25 Lovin is Easy - Sanctuary Boston Worship
 2PoeLzoHjjI,service,Ask Me About Family Values,,2025-08-06,24,3262,2025-08-21,"8 6 25 - ""Ask Me About Family Values"" - Sanctuary Boston Worship - Full Service"
@@ -202,7 +202,7 @@ x5KfIdbMrT0,service,Pilgrimage to Provincetown,,2025-07-16,19,3172,2025-08-11,"7
 pbdx01hbLBM,song,River / There's a River Flowin' in My Soul,,2025-07-16,114,315,2025-08-11,7-16-25 - River / There's a River Flowin' in My Soul - Sanctuary Boston Worship
 iz98a33wQf4,song,Magnificence,,2025-07-16,42,303,2025-08-11,7-16-25 Magnificence - Sanctuary Boston Worship
 XXptzA2uPr0,song,Oh River,MaMuse,2025-07-16,35,222,2025-08-11,7-16-25 Oh River by MaMuse - Sanctuary Boston Worship
-VbgvgaqYQsM,other,Reflection - Pilgrimage to Provincetown - Diego Garrido Barreto,,2025-07-16,15,918,2025-08-11,7-16-25 Reflection - Pilgrimage to Provincetown - Diego Garrido Barreto - Sanctuary Boston Worship
+VbgvgaqYQsM,other,Reflection - Pilgrimage to Provincetown,Diego Garrido Barreto,2025-07-16,15,918,2025-08-11,7-16-25 Reflection - Pilgrimage to Provincetown - Diego Garrido Barreto - Sanctuary Boston Worship
 -52t4x2H0L4,song,Pink Pony Club,Chappell Roan,2025-07-16,127,305,2025-08-11,7-16-25 Pink Pony Club By Chappell Roan - Sanctuary Boston Worship
 mAE6Amz9oCE,service,,,2025-05-21,32,2668,2025-05-31,5-21-25 Sanctuary Boston Full Service
 lEEHFVxn9Z8,song,Wherever is Your Heart - Home,,2025-05-07,125,474,2025-05-31,5-7-25 Wherever is Your Heart - Home  - Sanctuary Boston Worship
@@ -217,30 +217,30 @@ MF_FHaV4jec,song,22,Taylor Swift,2025-05-07,85,252,2025-05-31,5-7-25 - 22 by Tay
 qfUKCfRXD3o,song,Wide Open Spaces,,2025-04-16,50,198,2025-05-29,4-16-25- Wide Open Spaces - Sanctuary Boston Worship
 8COnTjUbO3Y,song,"If You Want to Sing Out, Sing Out",,2025-04-16,27,196,2025-05-29,"4-16-25 - If You Want to Sing Out, Sing Out - Sanctuary Boston Worship"
 6LgswVIwVcA,song,Exactly,,2025-04-16,33,246,2025-05-29,4-16-25 - Exactly - Sanctuary Boston Worship
-u3jiTVmDhqk,other,Reflection - Rev Alix Klingenberg,,2025-05-07,12,753,2025-05-28,5-7-25 Reflection - Rev Alix Klingenberg - Sanctuary Boston Worship
-MVtVFr9dbIw,other,Reflection - Lizandra Hawkinson,,2025-05-21,18,632,2025-05-28,5-21-25 Reflection - Lizandra Hawkinson - Sanctuary Boston Worship
-1nz_tDDwJCQ,other,Reflection - Ashley Mulclaire,,2025-04-16,22,724,2025-05-28,4-16-25 Reflection - Ashley Mulclaire - Sanctuary Boston Worship
+u3jiTVmDhqk,other,Reflection,Rev. Alix Klingenberg,2025-05-07,12,753,2025-05-28,5-7-25 Reflection - Rev Alix Klingenberg - Sanctuary Boston Worship
+MVtVFr9dbIw,other,Reflection,Lizandra Hawkinson,2025-05-21,18,632,2025-05-28,5-21-25 Reflection - Lizandra Hawkinson - Sanctuary Boston Worship
+1nz_tDDwJCQ,other,Reflection,Ashley Mulclaire,2025-04-16,22,724,2025-05-28,4-16-25 Reflection - Ashley Mulclaire - Sanctuary Boston Worship
 rDZ7ug1eEzU,song,More of This,,,15176,341,2025-04-24,More of This - The Sanctuary Boston (Official Music Video)
 rjSXLe6TEIw,song,Better Days,,2025-03-19,108,277,2025-03-23,3-19- 25 Better Days - Sanctuary Boston Worship
 bJjla5JZl_o,song,Gathered Here / Put Your Roots Down,,2025-03-19,60,414,2025-03-23,3-19- 25 Gathered Here / Put Your Roots Down - Sanctuary Boston Worship
-TZmLsmbhDJc,other,Reflection - Mud Season with Rev Rosemary Dodd,,2025-03-19,38,701,2025-03-23,3-19- 25 Reflection - Mud Season with Rev Rosemary Dodd - Sanctuary Boston Worship
+TZmLsmbhDJc,other,Reflection - Mud Season,Rev. Rosemary Dodd,2025-03-19,38,701,2025-03-23,3-19- 25 Reflection - Mud Season with Rev Rosemary Dodd - Sanctuary Boston Worship
 OYj16VzL-38,song,Planted,Alex Fam,2025-03-19,456,400,2025-03-23,3-19- 25 Planted by Alex Fam - Sanctuary Boston Worship
 5VeV-LG2zp4,service,,,2025-03-19,70,3462,2025-03-23,3-19- 25 - Sanctuary Boston Worship - Full Service
 q3IiWr9Y2U8,other,Support The Sanctuary Boston's First Album!,,,511,149,2025-03-21,Support The Sanctuary Boston's First Album!
 wqZgPg8wwjg,service,Carol Sing!,,2024-12-18,34,4943,2025-03-16,"12.18.24 Sanctuary Boston Worship ""Carol Sing!"""
 Fd2VUErFRb4,service,Generational Healing - Finding Who I Am,,2024-12-04,31,4201,2025-03-09,"12.04.24 Sanctuary Boston Worship ""Generational Healing - Finding Who I Am"""
 OO1DUvKObjs,song,Modah Ani,,,48,249,2025-02-28,2 29 25 Sanctuary Boston - Modah Ani
-EP0qEzuxN7k,other,Reflection - Living Gyroscopes with Rev. Stephanie,,2025-02-19,19,673,2025-02-28,2-19-25 Reflection -  Living Gyroscopes with Rev. Stephanie
+EP0qEzuxN7k,other,Reflection - Living Gyroscopes,Rev. Stephanie,2025-02-19,19,673,2025-02-28,2-19-25 Reflection -  Living Gyroscopes with Rev. Stephanie
 589UL-YA0ug,song,Magnificence,,2025-02-19,127,271,2025-02-28,2 19 25 Sanctuary Boston - Magnificence
 yQSOQuU8hg4,service,Generational Healing - Knowing What I'm Not,,2024-11-20,54,4200,2025-02-15,"11.20.24 Sanctuary Boston Worship ""Generational Healing - Knowing What I'm Not"""
-jTSjo-uPgW4,other,Lover of Leaving with Liz James,,2025-02-05,34,878,2025-02-12,2-5-25 Lover of Leaving with Liz James - Sanctuary Boston Worship
-e3t1aE-xFYI,other,Story for All Ages with Liz James,,2025-02-05,15,165,2025-02-12,2-5-25 Story for All Ages with Liz James - Sanctuary Boston Worship
+jTSjo-uPgW4,other,Lover of Leaving,Liz James,2025-02-05,34,878,2025-02-12,2-5-25 Lover of Leaving with Liz James - Sanctuary Boston Worship
+e3t1aE-xFYI,other,Story for All Ages,Liz James,2025-02-05,15,165,2025-02-12,2-5-25 Story for All Ages with Liz James - Sanctuary Boston Worship
 Pk2Ayfc42ug,song,Blackbird,,2025-02-05,39,152,2025-02-12,2-5-25 Blackbird - Sanctuary Boston Worship
 -Xh1mZtS6vY,service,Generational Healing,,2024-11-06,53,4862,2025-02-10,"11.06.24 Sanctuary Boston Worship ""Generational Healing"""
 JgjxR2RJesM,service,While I’m Here,,2024-10-30,46,3373,2025-02-08,"10.30.24 Sanctuary Boston Worship ""While I’m Here"""
 mbS0iIUVhzk,service,Through the Looking Glass - Reflecting Our World,,2024-10-16,19,3699,2025-02-02,"10.16.24 Sanctuary Boston Worship ""Through the Looking Glass - Reflecting Our World"""
 w4wUsQ-It5Q,song,Opening Medley,,2025-01-15,116,407,2025-01-16,1-15-25 Opening Medley - Sanctuary Boston Worship
-9J8HzMK-MQE,other,Reflection - Matt Meyer,,2025-01-15,67,801,2025-01-16,1-15-25 Reflection - Matt Meyer - Sanctuary Boston Worship
+9J8HzMK-MQE,other,Reflection,Matt Meyer,2025-01-15,67,801,2025-01-16,1-15-25 Reflection - Matt Meyer - Sanctuary Boston Worship
 qaAUl2gRZGg,song,Light One Candle,Peter Yarrow,2024-12-18,471,236,2024-12-31,Light One Candle by Peter Yarrow - 2024 Carol Sing
 eJsiUWUKNuQ,song,We Wish You a Merry Christmas,,2024-12-18,22,78,2024-12-31,We Wish You a Merry Christmas - 2024 Carol Sing
 XnF4wvyRSGw,song,We Wish You a Merry Christmas,,2024-12-18,23,78,2024-12-31,We Wish You a Merry Christmas (with lyrics) - 2024 Carol Sing
@@ -612,13 +612,13 @@ d8P9inIKoAQ,other,Words of Welcome,,2021-11-17,7,126,2021-12-09,Sanctuary Boston
 _obuLf2TYL8,song,When the Spirit Says Do,,2021-11-17,297,265,2021-12-09,Sanctuary Boston Song - When the Spirit Says Do (11.17.21)
 OMJEHYvugRU,song,This Is Me,,2021-11-17,95,288,2021-12-09,Sanctuary Boston Song - This Is Me (11.17.21)
 G0Xr_KDfFF8,song,We Can Do Hard Things,,2021-11-17,85,264,2021-12-09,Sanctuary Boston Song - We Can Do Hard Things (11.17.21)
--35qTnCIxdk,other,Reflection by Li Kynvi,,2021-11-17,126,775,2021-12-09,Sanctuary Boston Worship - Reflection by Li Kynvi (11.17.21)
+-35qTnCIxdk,other,Reflection,Li Kynvi,2021-11-17,126,775,2021-12-09,Sanctuary Boston Worship - Reflection by Li Kynvi (11.17.21)
 qUFUNlqRkV4,service,"Starting Over, Again",,2021-11-17,59,5090,2021-11-21,"11.17.2021 Sanctuary Boston Worship: ""Starting Over, Again"""
 zir2rvmv-Xw,other,Words of Welcome,,2021-10-20,13,88,2021-11-15,Sanctuary Boston Worship - Words of Welcome (10.20.2021)
 xTDniJX5B_k,song,History,,2021-10-21,132,342,2021-11-15,Sanctuary Boston Song - History (10.21.2021)
 tXuLVW4kDcs,service,With Our Own Hands,,2021-11-03,12,3686,2021-11-15,"11.3.2021 Sanctuary Boston Worship: ""With Our Own Hands"""
 Zin7Lt8EAJw,song,Sanctuary,,2021-10-20,289,137,2021-11-15,Sanctuary Boston Song - Sanctuary (10.20.2021)
-0WyOHWxbfpE,other,Reflection by Shaya French,,2021-10-20,24,548,2021-11-15,Sanctuary Boston Worship - Reflection by Shaya French (10.20.21)
+0WyOHWxbfpE,other,Reflection,Shaya French,2021-10-20,24,548,2021-11-15,Sanctuary Boston Worship - Reflection by Shaya French (10.20.21)
 0fcxWhuDtvc,service,Self Care and Community Care Part 3 of 3,,2021-10-20,61,3767,2021-10-24,"10.20.21 Sanctuary Boston Worship: ""Self Care and Community Care Part 3 of 3"""
 n_OKcIidQx8,service,Self Care and Community Care Part 1 of 3,,2021-09-29,13,3652,2021-10-10,"9. 29.2021 Sanctuary Boston Worship: ""Self Care and Community Care Part 1 of 3"""
 NYWe-OwtxFs,service,Lessons from Yom Kippur - Reflections on the Past Year,,2021-09-15,18,3867,2021-10-10,"9.15.2021 Sanctuary Boston Worship: ""Lessons from Yom Kippur - Reflections on the Past Year"""
@@ -638,7 +638,7 @@ zdizF0kC_oA,service,Finding Forgiveness: Part 2,,2021-05-05,50,4101,2021-05-06,"
 ojrXJcVHqGw,service,Homemade: Blue Boat Home,,2021-03-31,27,4259,2021-04-01,"03.31.2021 Sanctuary Boston Worship: ""Homemade: Blue Boat Home"""
 OAFkqYw-fNk,song,Hallelujah,MaMuse,,150,231,2021-04-01,"Hallelujah, by MaMuse. Performed by Sanctuary Musician, Li Kynvi"
 0Z6r-KbAZ1E,service,Homemade: Porches & Living Rooms,,2021-03-17,44,4287,2021-03-24,"3.17.2021 Sanctuary Boston Worship: ""Homemade: Porches & Living Rooms"""
-N0ZSOc5u-Es,other,Porches and Living Rooms: Shadow Puppet Art by Lucas Gonzalez-Milliken,,,18,76,2021-03-20,Porches and Living Rooms: Shadow Puppet Art by Lucas Gonzalez-milliken
+N0ZSOc5u-Es,other,Porches and Living Rooms: Shadow Puppet Art,Lucas Gonzalez-Milliken,,18,76,2021-03-20,Porches and Living Rooms: Shadow Puppet Art by Lucas Gonzalez-milliken
 urYgOznXq3E,service,Homemade: A Welcome Mat,,2021-03-03,26,5053,2021-03-04,"3.3.2021 Sanctuary Boston Worship: ""Homemade: A Welcome Mat"""
 RqohWu0Abfc,service,Just How Beloved?,,2021-02-17,44,4118,2021-02-21,"02.17.2021 Sanctuary Boston Worship: ""Just How Beloved?"""
 kUOWT_n7OPk,service,Being Good Ancestors,,2021-02-03,46,4555,2021-02-06,"02.03.2021 Sanctuary Boston Worship: ""Being Good Ancestors"""
