@@ -12,4 +12,5 @@ format:
       - text: |
           <script src="../assets/chords.js"></script>
           <script src="../assets/chord-shapes.js"></script>
+          <script src="../assets/chord-sound.js"></script>
           <script src="../assets/song.js"></script>

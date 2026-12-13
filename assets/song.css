@@ -126,3 +126,21 @@
 .song-instrument .form-check { margin: 0 0 0 0.5rem; }
 .song-chord-strip { display: flex; flex-wrap: wrap; gap: 0.25rem 0.75rem; margin: 0 0 1.25rem; }
 .song-chord-strip[hidden], .song-chord-strip:has(+ .song.no-chords) { display: none; }
+
+/* Each chord at the top is a button that plays it (assets/chord-sound.js). */
+.chord-play {
+  padding: 0;
+  border: 0;
+  border-radius: 0.4rem;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.chord-play svg { display: block; }
+.chord-play:hover { background: var(--bs-tertiary-bg); }
+.chord-play:focus-visible { outline: 2px solid var(--bs-primary); outline-offset: 1px; }
+.chord-play.is-playing { animation: chord-flash 0.5s ease-out; }
+@keyframes chord-flash { from { background: rgba(var(--bs-primary-rgb), 0.18); } to { background: transparent; } }
+.chord-play-hint { flex-basis: 100%; margin: 0; font-size: 0.8rem; color: var(--bs-secondary-color); }
+@media print { .chord-play-hint { display: none; } }

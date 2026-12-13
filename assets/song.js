@@ -92,7 +92,8 @@
     ]), bar.firstChild);
   }
 
-  // ---- chord pictures: point at a chord (or tap it) to see how to play it ----
+  // ---- chord pictures: point at a chord (or tap it) to see how to play it;
+  // at the top, tap a picture to hear it (assets/chord-sound.js) ----
   const S = window.ChordShapes;
   if (chords.length && S) {
     let instrument = load("instrument", "ukulele");
@@ -129,10 +130,25 @@
         if (seen.has(label)) return;
         seen.add(label);
         const pic = S.svg(label, instrument);
-        if (pic) pics.push(pic);
+        if (!pic) return;
+        // With assets/chord-sound.js loaded, each picture is a button that
+        // plays the chord.
+        pics.push(window.ChordSound
+          ? `<button type="button" class="chord-play" data-chord="${label.replace(/"/g, "&quot;")}" title="Play ${label.replace(/"/g, "&quot;")}">${pic}</button>`
+          : pic);
       }));
-      strip.innerHTML = pics.join("");
+      strip.innerHTML = pics.join("") +
+        (window.ChordSound && pics.length ? '<p class="chord-play-hint">Tap a chord to hear it.</p>' : "");
     }
+    strip.addEventListener("click", (e) => {
+      const b = e.target.closest(".chord-play");
+      const s = b && S.shape(b.dataset.chord, instrument);
+      if (!s) return;
+      window.ChordSound.play(s.frets, instrument);
+      b.classList.remove("is-playing");
+      void b.offsetWidth; // restart the flash
+      b.classList.add("is-playing");
+    });
     song.addEventListener("keychange", drawAll);
     drawAll();
 
