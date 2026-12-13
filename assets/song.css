@@ -105,7 +105,8 @@
 
 /* Chord pictures: point at a chord to see it. Built by assets/song.js. */
 .song .chord { cursor: pointer; }
-.song-instrument { display: flex; align-items: center; gap: 0.35rem; }
+.song-instrument { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; }
+.song-toolbar .form-check-label { white-space: nowrap; }
 .song-instrument select { width: auto; }
 .chord-pop {
   position: absolute;
@@ -146,3 +147,35 @@
 .chord-play-hint:has(+ .song-chord-strip + .song.no-chords) { display: none; }
 .chord-play-hint[hidden] { display: none; }
 @media print { .chord-play-hint { display: none; } }
+
+/* Play along: the bar at the foot of the screen (auto-scroll, step through). */
+.song-play { display: flex; align-items: center; gap: 0.35rem; }
+.song-dock {
+  position: fixed;
+  left: 50%;
+  bottom: max(0.75rem, env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  z-index: 1040;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.5rem;
+  max-width: calc(100vw - 1rem);
+  background: var(--bs-body-bg);
+  border: 1px solid var(--bs-border-color);
+  border-radius: 0.6rem;
+  box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.18);
+}
+.song-dock[hidden] { display: none; }
+.song-dock .btn { touch-action: manipulation; white-space: nowrap; }
+.song-dock-title { font-size: 0.85rem; color: var(--bs-secondary-color); margin-right: 0.15rem; }
+.song-dock-label { min-width: 4.2rem; text-align: center; font-variant-numeric: tabular-nums; }
+.song-dock-next { min-width: 6.5rem; padding-top: 0.45rem; padding-bottom: 0.45rem; font-size: 1rem; }
+.song-dock-close { margin-left: 0.25rem; }
+body.has-song-dock { padding-bottom: 5rem; }
+.song .chord.is-current { background: rgba(var(--bs-warning-rgb), 0.45); border-radius: 0.2rem; outline: 2px solid rgba(var(--bs-warning-rgb), 0.9); }
+@media (max-width: 420px) { .song-dock-title { display: none; } }
+/* On a phone the toolbar is several rows deep, so it scrolls away with the
+   page instead of covering the song; the play-along bar stays. */
+@media (max-width: 640px) { .song-toolbar { position: static; } }
+@media print { .song-dock { display: none !important; } }

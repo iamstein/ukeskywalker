@@ -1,11 +1,12 @@
-// Chord fingerings for ukulele (GCEA) and guitar (EADGBE), drawn as SVG.
+// Chord fingerings for ukulele (GCEA), baritone ukulele (DGBE) and guitar
+// (EADGBE), drawn as SVG, right- or left-handed.
 // Used by the chord chart pages and the chord pop-ups on song pages.
 // Exposes window.ChordShapes.
 (function () {
   const NOTE = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 };
   const ROOTS = ["C", "C#", "D", "Eb", "E", "F", "F#", "G", "Ab", "A", "Bb", "B"];
-  // Ukulele: G4 C4 E4 A4. Guitar: E2 A2 D3 G3 B3 E4.
-  const TUNING = { ukulele: [7, 0, 4, 9], guitar: [4, 9, 2, 7, 11, 4] };
+  // Ukulele: G4 C4 E4 A4. Baritone: D3 G3 B3 E4. Guitar: E2 A2 D3 G3 B3 E4.
+  const TUNING = { ukulele: [7, 0, 4, 9], baritone: [2, 7, 11, 4], guitar: [4, 9, 2, 7, 11, 4] };
 
   // Chord qualities: notes as semitones above the root. `optional` notes may
   // be left out on the ukulele, which has only four strings.
@@ -185,11 +186,18 @@
     return out;
   }
 
+  // The baritone is tuned a fourth below the ukulele, so a chord's
+  // baritone shape is the ukulele shape of the chord a fourth above it.
+  function baritone(c) {
+    const up = (c.pitch + 5) % 12;
+    return uke(Object.assign({}, c, { root: ROOTS[up], pitch: up }));
+  }
+
   // The fingering for a chord name on an instrument, or null.
   function shape(name, instrument) {
     const c = typeof name === "string" ? parse(name) : name;
     if (!c || !QUALITIES[c.quality]) return null;
-    const f = instrument === "guitar" ? guitar(c) : uke(c);
+    const f = instrument === "guitar" ? guitar(c) : instrument === "baritone" ? baritone(c) : uke(c);
     return f ? { chord: c, frets: f } : null;
   }
 
@@ -197,6 +205,8 @@
   // on top, ○ and × above the nut, the strings running down (low string on
   // the left), the frets across, and a dot where each finger goes. Colours are
   // set on the drawing itself (currentColor), so it needs no stylesheet.
+  // opts.lefty mirrors it, low string on the right, as a left-handed player
+  // sees the neck.
   function svg(name, instrument, opts) {
     opts = opts || {};
     const s = shape(name, instrument);
@@ -212,13 +222,13 @@
     const gap = instrument === "guitar" ? 14 : 16, fretH = 18, side = 26, top = 38;
     const gridW = gap * (n - 1), gridH = fretH * rows;
     const width = side * 2 + gridW, height = top + gridH + 6;
-    const x = (i) => side + gap * i;
+    const x = (i) => side + gap * (opts.lefty ? n - 1 - i : i);
     const y = (fr) => top + fretH * (fr - base) + fretH / 2;
     const mid = side + gridW / 2;
     const dotR = 5.5;
     const ink = 'stroke="currentColor"';
     const out = [];
-    out.push(`<svg class="chord-diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width * (opts.scale || 1)}" height="${height * (opts.scale || 1)}" role="img" aria-label="${esc(title)} on ${instrument}: ${f.map((v) => (v === null ? "x" : v)).join(" ")}">`);
+    out.push(`<svg class="chord-diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width * (opts.scale || 1)}" height="${height * (opts.scale || 1)}" role="img" aria-label="${esc(title)} on ${instrument === "baritone" ? "baritone ukulele" : instrument}${opts.lefty ? ", left-handed" : ""}: ${f.map((v) => (v === null ? "x" : v)).join(" ")}">`);
     out.push(`<text x="${mid}" y="17" text-anchor="middle" font-size="17" font-weight="600" fill="currentColor">${esc(title)}</text>`);
     // Frets across, strings down, and the nut (a thick line) when the
     // picture starts at the first fret.
@@ -231,7 +241,9 @@
     if (base === 1) {
       out.push(`<line x1="${x(0) - 0.6}" y1="${top - 1.5}" x2="${x(n - 1) + 0.6}" y2="${top - 1.5}" ${ink} stroke-width="4"/>`);
     } else {
-      out.push(`<text x="${x(0) - 7}" y="${y(base) + 4}" text-anchor="end" font-size="12" fill="currentColor">${base}fr</text>`);
+      out.push(opts.lefty
+        ? `<text x="${x(0) + 7}" y="${y(base) + 4}" text-anchor="start" font-size="12" fill="currentColor">${base}fr</text>`
+        : `<text x="${x(0) - 7}" y="${y(base) + 4}" text-anchor="end" font-size="12" fill="currentColor">${base}fr</text>`);
     }
     // A barre: one finger across the lowest fret, from a string to the
     // highest string, with nothing lower or open in between. Drawn when the
@@ -244,7 +256,8 @@
       const together = at[at.length - 1] - first === at.length - 1;
       const needed = fretted.length > 4 || together;
       if (at.length >= 2 && at[at.length - 1] === n - 1 && across && needed && (instrument !== "guitar" || n - 1 - first >= 3)) {
-        out.push(`<rect x="${x(first) - dotR}" y="${y(lo) - dotR}" width="${x(n - 1) - x(first) + 2 * dotR}" height="${2 * dotR}" rx="${dotR}" fill="currentColor"/>`);
+        const left = Math.min(x(first), x(n - 1)), span = Math.abs(x(n - 1) - x(first));
+        out.push(`<rect x="${left - dotR}" y="${y(lo) - dotR}" width="${span + 2 * dotR}" height="${2 * dotR}" rx="${dotR}" fill="currentColor"/>`);
       }
     }
     f.forEach((v, i) => {

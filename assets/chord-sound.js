@@ -1,10 +1,11 @@
 // Chord sounds: play a fingering from assets/chord-shapes.js as a strum,
-// low string to high, on ukulele (GCEA, high G) or guitar (EADGBE).
+// low string to high, on ukulele (GCEA, high G), baritone ukulele (DGBE) or
+// guitar (EADGBE).
 //
 // Each string is a recording of a nylon-string guitar (assets/sounds/guitar,
 // one note every three semitones, played a little faster or slower for the
-// notes between). The ukulele uses the same recordings, faded sooner, as its
-// short strings ring less long.
+// notes between). The ukuleles use the same recordings, faded sooner, as
+// their short strings ring less long.
 //
 // If the recordings can't be loaded, the strings are made in the browser by
 // the Karplus-Strong method instead: a short burst of noise sent round a
@@ -15,7 +16,7 @@
 // fetch the recordings before the first tap.
 (function () {
   // Open strings as MIDI notes, low string first (as chord-shapes.js lists them).
-  const OPEN = { ukulele: [67, 60, 64, 69], guitar: [40, 45, 50, 55, 59, 64] };
+  const OPEN = { ukulele: [67, 60, 64, 69], baritone: [50, 55, 59, 64], guitar: [40, 45, 50, 55, 59, 64] };
   // How far apart the strings sound in the strum, and for each sound how
   // loud a string is and how it fades. Recordings: `fade` is the time
   // constant of an extra fade, or 0 to let the recording ring out. The
@@ -23,6 +24,7 @@
   // Made strings: `ring` is the seconds to fall 60 dB, `soft` how mellow.
   const VOICE = {
     ukulele: { gap: 0.03, level: 2.2, fade: 0.45, made: { ring: 3.2, level: 0.32, soft: 0.55 } },
+    baritone: { gap: 0.03, level: 1.8, fade: 0.7, made: { ring: 3.8, level: 0.3, soft: 0.5 } },
     guitar: { gap: 0.025, level: 1.4, fade: 0, made: { ring: 4.5, level: 0.24, soft: 0.45 } },
   };
   const LENGTH = 3.5; // seconds of sound made for each note
