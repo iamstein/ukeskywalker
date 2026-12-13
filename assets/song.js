@@ -93,7 +93,8 @@
   }
 
   // ---- chord pictures: point at a chord (or tap it) to see how to play it;
-  // at the top, tap a picture to hear it (assets/chord-sound.js) ----
+  // click or tap a chord, in the song or at the top, to hear it
+  // (assets/chord-sound.js) ----
   const S = window.ChordShapes;
   if (chords.length && S) {
     let instrument = load("instrument", "ukulele");
@@ -115,14 +116,27 @@
       ]),
     ]));
 
+    // "Sound": clicking or tapping a chord plays it. On unless switched
+    // off; the choice is remembered.
+    const soundSwitch = el("input", { type: "checkbox", role: "switch", id: "sound-switch", class: "form-check-input" });
+    soundSwitch.checked = load("sound", "on") === "on";
+    soundSwitch.addEventListener("change", () => { save("sound", soundSwitch.checked ? "on" : "off"); drawAll(); });
+    const sound = () => !!window.ChordSound && soundSwitch.checked;
+    if (window.ChordSound) {
+      bar.appendChild(el("div", { class: "form-check form-switch song-tool" }, [
+        soundSwitch, el("label", { class: "form-check-label", for: "sound-switch", text: "Sound" }),
+      ]));
+    }
+
     const strip = el("div", { class: "song-chord-strip", "aria-label": "Chords in this song" });
     song.parentNode.insertBefore(strip, song);
     // One line under the toolbar saying how to hear the chords.
     const hint = el("p", { class: "chord-play-hint" });
     if (window.ChordSound) song.parentNode.insertBefore(hint, strip);
     function drawAll() {
+      hint.hidden = !sound();
       hint.innerHTML = allSwitch.checked ? "Tap a chord to hear it."
-        : "Switch on <strong>Show chords at top</strong>, then tap a chord to hear it.";
+        : "Tap a chord to hear it. <strong>Show chords at top</strong> puts them all above the song.";
       strip.hidden = !allSwitch.checked;
       if (strip.hidden) { strip.innerHTML = ""; return; }
       // Each chord once, in the order the song first plays it, spelled as
@@ -136,18 +150,17 @@
         seen.add(label);
         const pic = S.svg(label, instrument);
         if (!pic) return;
-        // With assets/chord-sound.js loaded, each picture is a button that
-        // plays the chord.
-        pics.push(window.ChordSound
+        // With sound on, each picture is a button that plays the chord.
+        pics.push(sound()
           ? `<button type="button" class="chord-play" data-chord="${label.replace(/"/g, "&quot;")}" title="Play ${label.replace(/"/g, "&quot;")}">${pic}</button>`
           : pic);
       }));
       strip.innerHTML = pics.join("");
-      if (window.ChordSound && pics.length) window.ChordSound.preload();
+      if (sound() && pics.length) window.ChordSound.preload();
     }
     strip.addEventListener("click", (e) => {
       const b = e.target.closest(".chord-play");
-      const s = b && S.shape(b.dataset.chord, instrument);
+      const s = b && sound() && S.shape(b.dataset.chord, instrument);
       if (!s) return;
       window.ChordSound.play(s.frets, instrument);
       b.classList.remove("is-playing");
@@ -192,10 +205,23 @@
       const c = e.target.closest(".chord");
       if (c && !c.contains(e.relatedTarget)) hide();
     });
-    // Touch screens: tap a chord to show it, tap anywhere else to close.
+    // Click or tap a chord to hear it (and, on touch screens, to see it);
+    // tap anywhere else to close the picture. "G,F,C" plays each in turn.
+    let queue = [];
+    function playNames(names) {
+      queue.forEach(clearTimeout);
+      queue = [];
+      names.forEach((name, i) => queue.push(setTimeout(() => {
+        const sh = S.shape(name, instrument);
+        if (sh) window.ChordSound.play(sh.frets, instrument);
+      }, i * 900)));
+    }
     document.addEventListener("click", (e) => {
       const c = e.target.closest && e.target.closest(".song .chord");
-      if (c && c !== current) show(c); else if (!pop.contains(e.target)) hide();
+      if (c) {
+        if (c !== current) show(c);
+        if (sound()) playNames(c.textContent.split(/[,;\s]+/).filter(Boolean));
+      } else if (!pop.contains(e.target)) hide();
     });
     window.addEventListener("scroll", () => { if (current && !current.matches(":hover")) hide(); }, { passive: true });
     document.addEventListener("keydown", (e) => { if (e.key === "Escape") hide(); });

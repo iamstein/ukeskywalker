@@ -104,7 +104,7 @@
 }
 
 /* Chord pictures: point at a chord to see it. Built by assets/song.js. */
-.song .chord { cursor: help; }
+.song .chord { cursor: pointer; }
 .song-instrument { display: flex; align-items: center; gap: 0.35rem; }
 .song-instrument select { width: auto; }
 .chord-pop {
@@ -144,4 +144,5 @@
 @keyframes chord-flash { from { background: rgba(var(--bs-primary-rgb), 0.18); } to { background: transparent; } }
 .chord-play-hint { margin: -0.5rem 0 0.75rem; font-size: 0.85rem; color: var(--bs-secondary-color); }
 .chord-play-hint:has(+ .song-chord-strip + .song.no-chords) { display: none; }
+.chord-play-hint[hidden] { display: none; }
 @media print { .chord-play-hint { display: none; } }
