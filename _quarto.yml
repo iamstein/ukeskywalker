@@ -10,6 +10,7 @@ project:
   resources:
     - "songs/files/**"
     - "assets/*.js"
+    - "assets/sounds/**"
 
 website:
   title: "Uke Skywalker"

@@ -139,6 +139,7 @@
       }));
       strip.innerHTML = pics.join("") +
         (window.ChordSound && pics.length ? '<p class="chord-play-hint">Tap a chord to hear it.</p>' : "");
+      if (window.ChordSound && pics.length) window.ChordSound.preload();
     }
     strip.addEventListener("click", (e) => {
       const b = e.target.closest(".chord-play");
