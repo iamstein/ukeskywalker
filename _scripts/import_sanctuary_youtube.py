@@ -273,6 +273,16 @@ def site_songs():
     return pages
 
 
+def group_key(name):
+    """Key for putting versions of one song in one row: like key(), and also
+    'Another World/All Shall Be Well' = 'Another World - All Shall Be Well',
+    St = Saint = Street, and 'Medley' left off the end of a two-song name."""
+    two = re.search(r"/|\s[-–]\s", name)
+    k = key(re.sub(r"\s*[/–]\s*|\s+-\s+", " ", name))
+    k = re.sub(r"\b(saint|street)\b", "st", k)
+    return re.sub(r" medley$", "", k) if two else k
+
+
 def same_song(artist, site_artist):
     """Two songs with one title are the same unless both artists are known and share no name."""
     words = lambda a: set(re.findall(r"[a-z]+", a.lower())) - {"the", "and", "by", "of"}
@@ -369,20 +379,38 @@ def build_page(rows, as_of):
         named = artists.get(key(r["song"]), set())
         if not r["artist"] and len(named) == 1:
             r["artist"] = next(iter(named))
-    times = {}
-    for r in songs:
-        times[key(r["song"])] = times.get(key(r["song"]), 0) + 1
+    # One row per song. Versions with the same name are one song unless both
+    # name artists that share no word. The most-viewed version is the row's
+    # link; the rest are numbered links under Other versions.
+    groups = {}
+    for r in sorted(songs, key=lambda r: (-int(r["views"] or 0), r["service_date"] or r["published"])):
+        versions = groups.setdefault(group_key(r["song"]), [])
+        for g in versions:
+            if same_song(r["artist"], next((v["artist"] for v in g if v["artist"]), "")):
+                g.append(r)
+                break
+        else:
+            versions.append([r])
+    song_groups = [g for versions in groups.values() for g in versions]
+    distinct = len(song_groups)
 
     song_rows = []
-    for r in sorted(songs, key=lambda r: (key(r["song"]), r["service_date"] or r["published"])):
+    for g in sorted(song_groups, key=lambda g: key(g[0]["song"])):
+        r, rest = g[0], g[1:]
         svc = services.get(r["service_date"])
-        page = site_page(pages, r)
+        page = next((site_page(pages, v) for v in g if site_page(pages, v)), None)
+        total = sum(int(v["views"] or 0) for v in g)
+        others = " ".join(
+            f'<a href="https://www.youtube.com/watch?v={esc(v["id"])}" '
+            f'title="{esc(nice_date(v["service_date"] or v["published"]) or "Undated")} · '
+            f'{int(v["views"] or 0):,} views">{i}</a>' for i, v in enumerate(rest, 1))
         song_rows.append([
             play_cell(r),
             cell(watch(r["id"], r["song"]), key(r["song"])),
-            cell(esc(r["artist"])),
+            cell(esc(next((v["artist"] for v in g if v["artist"]), ""))),
             date_cell(r),
-            views(r),
+            cell(f"{total:,}", total),
+            cell(f'<span class="versions">{others}</span>', len(rest)),
             cell(watch(svc["id"], "Full service") if svc else ""),
             cell(f'<a href="../songs/{page}.html">Chords</a>' if page else ""),
         ])
@@ -417,7 +445,6 @@ def build_page(rows, as_of):
             views(r),
         ])
 
-    distinct = len(times)
     return f"""---
 title: "Sanctuary Boston on YouTube"
 toc: true
@@ -441,13 +468,16 @@ Every video on the [Sanctuary Boston YouTube channel]({CHANNEL}), as of
 {len(svc_rows)} full worship gatherings, and {len(other_rows)} reflections and
 other parts of the service. View counts are as of that date.
 
-Most songs were filmed during a worship gathering. Each song links to its own
-video, and **Full service** links to the whole gathering it was sung in, when
-that is on the channel too. **Chords** links to the song's page on this site.
+Most songs were filmed during a worship gathering, and many more than once.
+Each song has one row, linked to its most-watched video; **Other versions**
+links the rest, numbered from most to least watched (point at a number to see
+its date and views), and **Views** adds up every version. **Full service**
+links to the whole gathering the main version was sung in, when that is on the
+channel too. **Chords** links to the song's page on this site.
 Type in a box to filter its table; click a column heading to sort.
 
 **Listening here.** Press ▶ beside a song, or **Play songs** to play every song
-the table shows, top to bottom; filter or sort first to choose what plays.
+the table shows, top to bottom, each in its most-watched version; filter or sort first to choose what plays.
 **▶ Songs** beside a gathering plays the songs sung that night. Only songs play
 unless you press play in the reflections table. A small player stays in the
 corner while you scroll. On a phone it plays while this page is open and the
@@ -459,7 +489,8 @@ screen is on.
 
 ```{{=html}}
 {table("song-videos", [("", "none"), ("Song", "text"), ("Artist", "text"), ("Sung", "text"),
-                  ("Views", "number"), ("Gathering", "text"), ("This site", "text")], song_rows)}
+                  ("Views", "number"), ("Other versions", "number"), ("Gathering", "text"),
+                  ("This site", "text")], song_rows)}
 ```
 
 ## Full services
