@@ -110,7 +110,7 @@
     bar.appendChild(el("div", { class: "song-tool song-instrument" }, [
       el("label", { for: "instrument-select", text: "Chord pictures" }), pick,
       el("div", { class: "form-check form-switch" }, [
-        allSwitch, el("label", { class: "form-check-label", for: "all-chords-switch", text: "All at top" }),
+        allSwitch, el("label", { class: "form-check-label", for: "all-chords-switch", text: "Show chords at top" }),
       ]),
     ]));
 
