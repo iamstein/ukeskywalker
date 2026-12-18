@@ -23,7 +23,7 @@ listing:
       added: "Added"
 ---
 
-![](assets/banner-uke.jpg){.home-banner fig-alt="A grey metal ukulele flying like a starship through black space, with glowing red, green, blue and purple strings, past stars, planets and a galaxy"}
+![](assets/banner-uke.jpg){.home-banner fig-alt="A grey metal ukulele flying through black space like a starship, with glowing red, green, blue and purple strings, a soft blue engine glow at its tail, and stars blurred into streaks"}
 
 All []{.song-count} songs on the site, A to Z. Type in the box to find a song by title
 or artist, or use the search in the top bar to find one by a line of its
