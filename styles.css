@@ -15,8 +15,8 @@
 /* Home page banner */
 .home-banner { width: 100%; height: auto; border-radius: 0.5rem; margin-bottom: 0.5rem; }
 
-/* Round ukulele next to the site name */
-.navbar-brand img.navbar-logo { border-radius: 50%; max-height: 34px; }
+/* Ukulele next to the site name */
+.navbar-brand img.navbar-logo { max-height: 40px; }
 
 /* One blue for links, chords, switches and buttons: the primary blue from theme.scss. */
 :root {
