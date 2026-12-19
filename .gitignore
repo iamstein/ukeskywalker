@@ -8,3 +8,6 @@
 
 # Local source recordings
 /audio/ignored/
+
+# Draft song transcriptions and follow-along videos, kept only on this computer for now
+/scores/
