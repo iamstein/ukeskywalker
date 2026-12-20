@@ -2,16 +2,18 @@
 # requires-python = ">=3.11"
 # dependencies = ["moderngl", "numpy", "scipy", "pillow"]
 # ///
-"""Render the small icons from the same 3D ukulele as the home page picture.
+"""Render the menu bar logo from the same 3D ukulele as the home page picture.
 
 Run: uv run _scripts/banner/render_icons.py
-An optional argument writes them to another folder.
+An optional argument writes it to another folder.
 
-assets/favicon-uke.png  browser tab: the ukulele on a transparent background
-assets/logo-uke.png     menu bar: the ukulele on a black circle with white stars
+assets/logo-uke.png  menu bar: the ukulele on a black circle with white stars
+
+The browser tab icon is not made here: assets/favicon-uke.svg is a simpler
+drawing made for 16 pixels, and assets/favicon-uke.png is that drawing at 64.
 
 The neck is shorter and wider and the strings thicker than in the big picture,
-so that the four colors still show at small sizes.
+so that the four colors still show at a small size.
 """
 import math
 import sys
@@ -90,17 +92,7 @@ rows, cols = np.nonzero(a > 0.3)
 unit = 2 * VIEW / N
 cx, cy = (cols.min() + cols.max() + 1) / 2, (rows.min() + rows.max() + 1) / 2
 middle = (-(cx - N / 2) * unit, (cy - N / 2) * unit)
-half_box = max(np.ptp(cols), np.ptp(rows)) / 2 * unit
 radius = np.hypot(cols + 0.5 - cx, rows + 0.5 - cy).max() * unit
-
-# browser tab: light only where it lies on the ukulele, plus a little engine glow outside it
-u, g, a = ukulele(half_box * 1.03, middle)
-lum = g.max(-1)
-halo = np.clip(lum * 0.9, 0, 0.55) * (1 - a)
-alpha = a + halo
-tint = tone(1.5 * g / np.maximum(lum, 1e-4)[..., None])
-body = tone((u + g * a[..., None]) / np.maximum(a, 1e-3)[..., None] * 1.25)
-save((body * a[..., None] + tint * halo[..., None]) / np.maximum(alpha, 1e-3)[..., None], alpha, "favicon-uke.png")
 
 # menu bar: black circle with stars
 u, g, a = ukulele(radius * 1.07, middle)
