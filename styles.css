@@ -66,7 +66,7 @@
 .video-table th[data-type="none"], .video-table td:has(> .play-btn) { width: 1%; white-space: nowrap; }
 .play-btn { border: none; background: none; color: var(--bs-link-color); padding: 0 0.25rem; font-size: 0.9rem; line-height: 1.5; }
 .play-btn:hover, .play-btn:focus-visible { color: var(--bs-body-color); }
-.video-table tr.is-playing > td { background-color: rgba(27, 106, 201, 0.14) !important; box-shadow: none; }
+.video-table tr.is-playing > td { background-color: rgba(var(--bs-primary-rgb), 0.14) !important; box-shadow: none; }
 
 /* The player (assets/video-player.js). YouTube needs the video at least 200px by 200px. */
 .video-player {
@@ -132,3 +132,32 @@ body.video-player-open { padding-bottom: 290px; }
 .chord-play:focus-visible { outline: 2px solid var(--bs-primary); outline-offset: 1px; }
 .chord-play.is-playing { animation: chord-flash 0.5s ease-out; }
 @keyframes chord-flash { from { background: rgba(var(--bs-primary-rgb), 0.18); } to { background: transparent; } }
+
+/* Dark mode: Quarto puts quarto-dark on the body. Bootstrap's own colors come
+   from theme-dark.scss; these are the ones set by hand in this file. On screen
+   only, so a page printed from dark mode still comes out black on white. */
+@media screen {
+  body.quarto-dark {
+    color-scheme: dark;
+    --bs-link-color: #7ab3f5;
+    --bs-link-color-rgb: 122, 179, 245;
+  }
+  .quarto-dark .search-grid { stroke: #363b41; }
+  .quarto-dark .search-grid.is-base { stroke: #7c848c; }
+  .quarto-dark .search-axis { fill: #a9b1b9; }
+  .quarto-dark .search-line.is-clicks { stroke: #5aa2f2; }
+  .quarto-dark .search-dot { stroke: var(--bs-body-bg); }
+  .quarto-dark .search-dot.is-clicks { fill: #5aa2f2; }
+  .quarto-dark .search-mark-label { fill: #ced4da; }
+  .quarto-dark .search-cross { stroke: #6c757d; }
+  .quarto-dark .search-tip { background: var(--bs-tertiary-bg); border-color: var(--bs-border-color); }
+}
+@media print {
+  body.quarto-dark {
+    --bs-body-bg: #fff; --bs-body-color: #000;
+    --bs-secondary-color: #555; --bs-border-color: #ccc;
+    --bs-secondary-bg: #eee; --bs-tertiary-bg: #f5f5f5;
+    --bs-primary: #1b6ac9; --bs-primary-rgb: 27, 106, 201;
+    background: #fff !important; color: #000 !important;
+  }
+}

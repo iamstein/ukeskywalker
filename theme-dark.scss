@@ -1,0 +1,34 @@
+/*-- scss:defaults --*/
+// Dark mode. Loaded after Cosmo in place of theme.scss (see _quarto.yml).
+// Colors in styles.css that are not Bootstrap variables have dark values there.
+$body-bg: #181a1d;
+$body-color: #dee2e6;
+// A lighter blue than theme.scss, for contrast on the dark page.
+$primary: #7ab3f5;
+$link-color: #7ab3f5;
+$navbar-bg: #22252a;
+$navbar-fg: #dee2e6;
+$footer-bg: #181a1d;
+$footer-fg: #adb5bd;
+$body-secondary-color: #a9b1b9;
+$body-secondary-bg: #2d3136;
+$body-tertiary-bg: #25282d;
+$text-muted: #a9b1b9;
+// Outline buttons such as Print.
+$secondary: #a9b1b9;
+$input-group-addon-bg: #2d3136;
+$input-group-addon-color: #dee2e6;
+$input-placeholder-color: #a9b1b9;
+$form-select-indicator-color: #dee2e6;
+$form-switch-color: #a9b1b9;
+$code-color: #d6b4fc;
+$code-bg: #2d3136;
+$border-color: #444a51;
+$input-bg: #212428;
+$input-color: #dee2e6;
+$input-border-color: #596068;
+$popover-bg: #25282d;
+$dropdown-bg: #25282d;
+$dropdown-link-color: #dee2e6;
+$dropdown-link-hover-bg: #343940;
+$dropdown-border-color: #444a51;

@@ -98,7 +98,9 @@ assets/song.css           # screen and print layout for song pages
 assets/songbook.css       # screen and print layout for printable sheets
 assets/compressor.js
 assets/transposer.js
-styles.css                # site-wide styles
+styles.css                # site-wide styles, with the dark-mode colors that are not Bootstrap's
+theme.scss                # light theme colors
+theme-dark.scss           # dark theme colors; follows the device until the menu bar switch is used; printing is always light
 _scripts/import_sheet.py  # sheet -> data/songs.csv
 _scripts/import_docs.py   # Google Docs -> songs/<slug>.qmd
 _scripts/make_pdfs.sh     # prints each song sheet to PDF after rendering
