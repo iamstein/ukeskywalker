@@ -20,6 +20,9 @@ Run from the repository root:
 Fetching reads the channel's public pages; no API key or sign-in. View counts
 are as of the run. New videos have their upload date read from their own page,
 a few seconds apart so YouTube does not block the run.
+
+GitHub runs this on the 1st of each month and publishes the result:
+.github/workflows/update-sanctuary-youtube.yml.
 """
 
 import csv
@@ -43,6 +46,7 @@ FIELDS = ["id", "kind", "song", "artist", "service_date", "views", "seconds",
 UA = {"User-Agent": "Mozilla/5.0", "Accept-Language": "en-US"}
 SERVICE_SECONDS = 25 * 60   # longer than this is a full gathering
 TALK_SECONDS = 9 * 60       # a non-song this long is a reflection
+MIN_KEPT = 0.95             # stop if a run finds less than this share of the last run's videos
 
 
 # --------------------------------------------------------------------------
@@ -536,6 +540,11 @@ def main():
         as_of = m.group(1) if m else dt.date.today().isoformat()
     else:
         videos = fetch_channel()
+        # Far fewer videos than last time means YouTube blocked the run or changed
+        # its pages, not that they were deleted: stop before overwriting the list.
+        if len(videos) < MIN_KEPT * len(old):
+            sys.exit(f"Read only {len(videos)} videos; the last run had {len(old)}. "
+                     "Nothing was changed.")
         as_of = dt.date.today().isoformat()
 
     rows = []
